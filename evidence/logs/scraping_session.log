@@ -1,0 +1,99 @@
+Script started on 2026-12-16 13:53:40+00:00 [COMMAND="uv run --active python starter_client.py" TERM="xterm-256color" TTY="/dev/pts/5" COLUMNS="147" LINES="18"]
+[1m[33mwarning[39m[0m[1m:[0m [1m`VIRTUAL_ENV=/opt/venv` does not match the project environment path `.venv` and will be ignored; use `--active` to target the active environment instead[0m
+2026-12-16 13:53:48,100 - INFO - Server 'llm_inference' initialized
+⠋ Resolving dependencies...                                                                                                                        [2K⠙ Resolving dependencies...                                                                                                                        [2K⠋ Resolving dependencies...                                                                                                                        [2K⠙ Resolving dependencies...                                                                                                                        [2K⠙ mcp-server-sqlite==2025.4.25                                                                                                                     [2K⠙ mcp==1.30.0                                                                                                                                      [2K⠙ mcp==1.30.0                                                                                                                                      [2K⠙ mcp==1.30.0                                                                                                                                      [2K⠙ anyio==4.16.0                                                                                                                                    [2K⠙ httpx-sse==0.4.3                                                                                                                                 [2K⠙ httpx==0.29.0                                                                                                                                    [2K⠙ jsonschema==4.26.0                                                                                                                               [2K⠙ pydantic-settings==2.16.4                                                                                                                        [2K⠙ pydantic==2.14.4                                                                                                                                 [2K⠙ pydantic==2.14.4                                                                                                                                 [2K⠹ pydantic==2.14.4                                                                                                                                 [2K⠹ pydantic-core==2.50.5                                                                                                                            [2K⠹ pyjwt==2.15.1                                                                                                                                    [2K⠹ pyjwt==2.15.1                                                                                                                                    [2K⠹ python-multipart==0.0.34                                                                                                                         [2K⠹ sse-starlette==4.0.1                                                                                                                             [2K⠹ starlette==1.10.0                                                                                                                                [2K⠹ starlette==1.10.0                                                                                                                                [2K⠹ typing-extensions==4.16.0                                                                                                                        [2K⠹ typing-extensions==4.16.0                                                                                                                        [2K⠹ typing-inspection==0.4.5                                                                                                                         [2K⠹ cryptography==51.0.1                                                                                                                             [2K⠹ pycparser==3.12                                                                                                                                  [2K2026-12-16 13:53:49,828 - INFO - Server 'sqlite' initialized
+Secure MCP Filesystem Server running on stdio
+2026-12-16 13:53:51,430 - INFO - Server 'filesystem' initialized
+2026-12-16 13:53:51,432 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+Client does not support MCP Roots, using allowed directories set from server args: [ [32m'/workspace'[39m ]
+
+Connected to 3 server(s)
+Available tools: ['scrape_websites', 'extract_scraped_info', 'read_query', 'write_query', 'create_table', 'list_tables', 'describe_table', 'append_insight', 'read_file', 'read_text_file', 'read_media_file', 'read_multiple_files', 'write_file', 'edit_file', 'create_directory', 'list_directory', 'list_directory_with_sizes', 'directory_tree', 'move_file', 'search_files', 'get_file_info', 'list_allowed_directories']
+2026-12-16 13:53:51,446 - INFO - Executing tool 'write_query' on server 'sqlite' (attempt 1/3)
+2026-12-16 13:53:51,450 - INFO - ✓ Data extraction tables initialized
+Data extraction enabled
+
+MCP Chatbot with Data Extraction Started!
+Type your queries, 'show data' to view stored data, or 'quit' to exit.
+
+Query: scrape these sites: {"cloudrift": "https://www.cloudrift.ai/inference", "deepinfra": "https://deepinfra.com/pricing", "together": "https://www.together.ai/pricing", "fireworks": "https://fireworks.ai/pricing"}
+2026-12-16 13:54:09,930 - INFO - HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-16 13:54:09,963 - INFO - Executing tool 'scrape_websites' on server 'llm_inference' (attempt 1/3)
+2026-12-16 13:54:09,965 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2026-12-16 13:54:09,966 - __main__ - INFO - Scraping cloudrift: https://www.cloudrift.ai/inference
+2026-12-16 13:54:10,324 - __main__ - INFO - Successfully scraped cloudrift
+2026-12-16 13:54:10,324 - __main__ - INFO - Scraping deepinfra: https://deepinfra.com/pricing
+2026-12-16 13:54:10,854 - __main__ - INFO - Successfully scraped deepinfra
+2026-12-16 13:54:10,854 - __main__ - INFO - Scraping together: https://www.together.ai/pricing
+2026-12-16 13:54:11,391 - __main__ - INFO - Successfully scraped together
+2026-12-16 13:54:11,391 - __main__ - INFO - Scraping fireworks: https://fireworks.ai/pricing
+2026-12-16 13:54:11,802 - __main__ - INFO - Successfully scraped fireworks
+2026-12-16 13:54:11,803 - __main__ - INFO - Scraping completed. Successful: ['cloudrift', 'deepinfra', 'together', 'fireworks']
+2026-12-16 13:54:13,375 - INFO - HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 200 OK"
+All four sites were scraped successfully: cloudrift, deepinfra, together, and fireworks.
+
+I can pull out specific information from any of them, such as model pricing, or compare the four side by side. Tell me what you're after.
+2026-12-16 13:54:14,591 - INFO - HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-16 13:54:14,592 - INFO - Structured extraction stop_reason=end_turn
+2026-12-16 13:54:14,593 - INFO - Structured extraction content blocks=2
+2026-12-16 13:54:14,593 - INFO - Structured extraction block type=thinking
+2026-12-16 13:54:14,593 - INFO - Structured extraction block type=text
+2026-12-16 13:54:14,593 - INFO - Structured extraction response length=13
+2026-12-16 13:54:14,593 - INFO - Structured extraction raw response: '{"plans": []}'
+2026-12-16 13:54:14,593 - INFO - Raw extraction response: '{"plans": []}'
+2026-12-16 13:54:14,593 - INFO - Stored 0 pricing plans
+
+
+
+Query: Compare cloudrift ai and deepinfra's costs for deepseek v3
+2026-12-16 13:55:26,150 - INFO - HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-16 13:55:26,152 - INFO - Executing tool 'extract_scraped_info' on server 'llm_inference' (attempt 1/3)
+2026-12-16 13:55:26,153 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2026-12-16 13:55:26,154 - __main__ - INFO - Extracting information for identifier: cloudrift
+2026-12-16 13:55:26,154 - __main__ - INFO - Files in scraped_content: ['together_markdown.txt', 'together_html.txt', 'DeepInfra_markdown.txt', 'DeepInfra_html.txt', 'fireworks_html.txt', 'CloudRift_markdown.txt', 'deepinfra_html.txt', 'scraped_metadata.json', 'CloudRift_html.txt', 'deepinfra_markdown.txt', 'cloudrift_html.txt', 'fireworks_markdown.txt', 'cloudrift_markdown.txt']
+2026-12-16 13:55:26,154 - __main__ - INFO - Checking metadata file: scraped_content/scraped_metadata.json
+2026-12-16 13:55:26,158 - INFO - Executing tool 'extract_scraped_info' on server 'llm_inference' (attempt 1/3)
+2026-12-16 13:55:26,160 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2026-12-16 13:55:26,160 - __main__ - INFO - Extracting information for identifier: deepinfra
+2026-12-16 13:55:26,160 - __main__ - INFO - Files in scraped_content: ['together_markdown.txt', 'together_html.txt', 'DeepInfra_markdown.txt', 'DeepInfra_html.txt', 'fireworks_html.txt', 'CloudRift_markdown.txt', 'deepinfra_html.txt', 'scraped_metadata.json', 'CloudRift_html.txt', 'deepinfra_markdown.txt', 'cloudrift_html.txt', 'fireworks_markdown.txt', 'cloudrift_markdown.txt']
+2026-12-16 13:55:26,160 - __main__ - INFO - Checking metadata file: scraped_content/scraped_metadata.json
+2026-12-16 13:55:35,200 - INFO - HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 200 OK"
+**Short answer: I can't make a like-for-like comparison from the data I scraped.** DeepInfra lists a per-token price for DeepSeek V3. CloudRift's pricing page covers only GPU rental by the hour, with no DeepSeek V3 or other per-token pricing.
+
+**DeepInfra (per 1M tokens, from deepinfra.com/deepseek-ai/DeepSeek-V3):**
+- Default tier: $0.32 input / $0.89 output
+- Flex tier (0.8×): $0.256 input / $0.712 output
+- Blended at a 3:1 input-to-output ratio: about $0.46 per 1M tokens (default tier)
+
+**CloudRift (GPU rental, per GPU per hour, on-demand / 3-month reserved):**
+- H200 SXM: $3.50 / $2.98
+- B200 SXM: $6.00 / $5.10
+- H100 SXM: $3.00 / $2.55 (listed as "Request," not instant rent)
+
+**Rough self-hosting math:** DeepSeek V3 has 671B parameters, so its FP8 weights alone are about 671 GB. That rules out a single H100 and roughly needs 8×H200 (1,128 GB) or 8×B200 (1,440 GB).
+- 8×H200 on-demand: $28/hr, about $20,440/month running 24/7
+- 8×H200 3-month reserved: about $23.84/hr, about $17,400/month
+
+To break even with DeepInfra's default tier at the blended rate, that setup would need to serve about 44B tokens a month, roughly 2.5M tokens per hour sustained. I don't have throughput benchmarks for this model on CloudRift hardware, so I can't say whether it would reach that. Also, hourly GPU cost ignores your engineering time, idle capacity, and redundancy, and DeepInfra's zero-retention, pay-per-token model has none of those costs.
+
+**Bottom line:** DeepInfra is the only one of the two with a direct DeepSeek V3 price. CloudRift only makes sense if you run your own serving stack and keep the GPUs busy. If you tell me your expected monthly token volume, I can work out the break-even point more precisely. Getting an actual CloudRift quote for a multi-GPU DeepSeek V3 deployment would also help, since their page says it is available on request.
+2026-12-16 13:55:43,563 - INFO - HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-16 13:55:43,592 - INFO - Structured extraction stop_reason=end_turn
+2026-12-16 13:55:43,592 - INFO - Structured extraction content blocks=2
+2026-12-16 13:55:43,592 - INFO - Structured extraction block type=thinking
+2026-12-16 13:55:43,592 - INFO - Structured extraction block type=text
+2026-12-16 13:55:43,593 - INFO - Structured extraction response length=2812
+2026-12-16 13:55:43,593 - INFO - Structured extraction raw response: '{\n  "plans": [\n    {\n      "company_name": "DeepInfra",\n      "plan_name": "DeepSeek V3 default tier",\n      "input_tokens": 0.32,\n      "output_tokens": 0.89,\n      "currency": "USD",\n      "billing_period": "per million tokens",\n      "features": [\n        "Pay-per-token pricing",\n        "Zero-retention model, as described in the source"\n      ],\n      "limitations": "Prices are per 1M tokens as listed in the scraped text (source cited as deepinfra.com/deepseek-ai/DeepSeek-V3). The blended rate and self-hosting estimates in the text are derived calculations, not explicit prices, so they are excluded. Scraped data may not be current."\n    },\n    {\n      "company_name": "DeepInfra",\n      "plan_name": "DeepSeek V3 flex tier",\n      "input_tokens": 0.256,\n      "output_tokens": 0.712,\n      "currency": "USD",\n      "billing_period": "per million tokens",\n      "features": [\n        "Flex tier, listed as 0.8x the default tier"\n      ],\n      "limitations": "Prices are per 1M tokens as listed in the scraped text. The 0.8x multiplier is stated in the source. Scraped data may not be current."\n    },\n    {\n      "company_name": "CloudRift",\n      "plan_name": "H200 SXM GPU rental",\n      "input_tokens": null,\n      "output_tokens": null,\n      "currency": "USD",\n      "billing_period": "hourly",\n      "features": [\n        "On-demand: $3.50 per GPU per hour",\n        "3-month reserved: $2.98 per GPU per hour"\n      ],\n      "limitations": "GPU rental pricing, not per-token pricing. No DeepSeek V3 or other token pricing is listed on this page, so token fields are null. Scraped data may not be current."\n    },\n    {\n      "company_name": "CloudRift",\n      "plan_name": "B200 SXM GPU rental",\n      "input_tokens": null,\n      "output_tokens": null,\n      "currency": "USD",\n      "billing_period": "hourly",\n      "features": [\n        "On-demand: $6.00 per GPU per hour",\n        "3-month reserved: $5.10 per GPU per hour"\n      ],\n      "limitations": "GPU rental pricing, not per-token pricing. No DeepSeek V3 or other token pricing is listed on this page, so token fields are null. Scraped data may not be current."\n    },\n    {\n      "company_name": "CloudRift",\n      "plan_name": "H100 SXM GPU rental",\n      "input_tokens": null,\n      "output_tokens": null,\n      "currency": "USD",\n      "billing_period": "hourly",\n      "features": [\n        "On-demand: $3.00 per GPU per hour",\n        "3-month reserved: $2.55 per GPU per hour",\n        "Listed as \'Request\' rather than instant rental"\n      ],\n      "limitations": "GPU rental pricing, not per-token pricing. No DeepSeek V3 or other token pricing is listed on this page, so token fields are null. Availability is on request, so the listed price may not be immediately obtainable. Scraped data may not be current."\n    }\n  ]\n}'
+2026-12-16 13:55:43,593 - INFO - Raw extraction response: '{\n  "plans": [\n    {\n      "company_name": "DeepInfra",\n      "plan_name": "DeepSeek V3 default tier",\n      "input_tokens": 0.32,\n      "output_tokens": 0.89,\n      "currency": "USD",\n      "billing_period": "per million tokens",\n      "features": [\n        "Pay-per-token pricing",\n        "Zero-retention model, as described in the source"\n      ],\n      "limitations": "Prices are per 1M tokens as listed in the scraped text (source cited as deepinfra.com/deepseek-ai/DeepSeek-V3). The blended rate and self-hosting estimates in the text are derived calculations, not explicit prices, so they are excluded. Scraped data may not be current."\n    },\n    {\n      "company_name": "DeepInfra",\n      "plan_name": "DeepSeek V3 flex tier",\n      "input_tokens": 0.256,\n      "output_tokens": 0.712,\n      "currency": "USD",\n      "billing_period": "per million tokens",\n      "features": [\n        "Flex tier, listed as 0.8x the default tier"\n      ],\n      "limitations": "Prices are per 1M tokens as listed in the scraped text. The 0.8x multiplier is stated in the source. Scraped data may not be current."\n    },\n    {\n      "company_name": "CloudRift",\n      "plan_name": "H200 SXM GPU rental",\n      "input_tokens": null,\n      "output_tokens": null,\n      "currency": "USD",\n      "billing_period": "hourly",\n      "features": [\n        "On-demand: $3.50 per GPU per hour",\n        "3-month reserved: $2.98 per GPU per hour"\n      ],\n      "limitations": "GPU rental pricing, not per-token pricing. No DeepSeek V3 or other token pricing is listed on this page, so token fields are null. Scraped data may not be current."\n    },\n    {\n      "company_name": "CloudRift",\n      "plan_name": "B200 SXM GPU rental",\n      "input_tokens": null,\n      "output_tokens": null,\n      "currency": "USD",\n      "billing_period": "hourly",\n      "features": [\n        "On-demand: $6.00 per GPU per hour",\n        "3-month reserved: $5.10 per GPU per hour"\n      ],\n      "limitations": "GPU rental pricing, not per-token pricing. No DeepSeek V3 or other token pricing is listed on this page, so token fields are null. Scraped data may not be current."\n    },\n    {\n      "company_name": "CloudRift",\n      "plan_name": "H100 SXM GPU rental",\n      "input_tokens": null,\n      "output_tokens": null,\n      "currency": "USD",\n      "billing_period": "hourly",\n      "features": [\n        "On-demand: $3.00 per GPU per hour",\n        "3-month reserved: $2.55 per GPU per hour",\n        "Listed as \'Request\' rather than instant rental"\n      ],\n      "limitations": "GPU rental pricing, not per-token pricing. No DeepSeek V3 or other token pricing is listed on this page, so token fields are null. Availability is on request, so the listed price may not be immediately obtainable. Scraped data may not be current."\n    }\n  ]\n}'
+2026-12-16 13:55:43,593 - INFO - Executing tool 'write_query' on server 'sqlite' (attempt 1/3)
+2026-12-16 13:55:43,601 - INFO - Executing tool 'write_query' on server 'sqlite' (attempt 1/3)
+2026-12-16 13:55:43,606 - INFO - Executing tool 'write_query' on server 'sqlite' (attempt 1/3)
+2026-12-16 13:55:46,291 - INFO - Executing tool 'write_query' on server 'sqlite' (attempt 1/3)
+2026-12-16 13:55:46,295 - INFO - Executing tool 'write_query' on server 'sqlite' (attempt 1/3)
+2026-12-16 13:55:46,299 - INFO - Stored 5 pricing plans
+
+
+
+Query: quit
+
+Script done on 2026-12-16 13:56:31+00:00 [COMMAND_EXIT_CODE="0"]

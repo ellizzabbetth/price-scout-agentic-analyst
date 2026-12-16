@@ -1,0 +1,92 @@
+Script started on 2026-12-16 13:57:30+00:00 [COMMAND="uv run --active python starter_client.py" TERM="xterm-256color" TTY="/dev/pts/5" COLUMNS="147" LINES="15"]
+[1m[33mwarning[39m[0m[1m:[0m [1m`VIRTUAL_ENV=/opt/venv` does not match the project environment path `.venv` and will be ignored; use `--active` to target the active environment instead[0m
+2026-12-16 13:57:38,826 - INFO - Server 'llm_inference' initialized
+⠋ Resolving dependencies...                                                                                                                        [2K⠙ Resolving dependencies...                                                                                                                        [2K⠋ Resolving dependencies...                                                                                                                        [2K⠙ Resolving dependencies...                                                                                                                        [2K⠙ mcp-server-sqlite==2025.4.25                                                                                                                     [2K⠙ mcp==1.30.0                                                                                                                                      [2K⠙ mcp==1.30.0                                                                                                                                      [2K⠙ mcp==1.30.0                                                                                                                                      [2K⠙ anyio==4.16.0                                                                                                                                    [2K⠙ httpx-sse==0.4.3                                                                                                                                 [2K⠙ httpx==0.29.0                                                                                                                                    [2K⠙ jsonschema==4.26.0                                                                                                                               [2K⠙ pydantic-settings==2.16.4                                                                                                                        [2K⠙ pydantic==2.14.4                                                                                                                                 [2K⠙ pydantic==2.14.4                                                                                                                                 [2K⠙ pydantic-core==2.50.5                                                                                                                            [2K⠙ pyjwt==2.15.1                                                                                                                                    [2K⠙ pyjwt==2.15.1                                                                                                                                    [2K⠙ python-multipart==0.0.34                                                                                                                         [2K⠙ sse-starlette==4.0.1                                                                                                                             [2K⠙ starlette==1.10.0                                                                                                                                [2K⠙ starlette==1.10.0                                                                                                                                [2K2026-12-16 13:57:40,254 - INFO - Server 'sqlite' initialized
+Secure MCP Filesystem Server running on stdio
+2026-12-16 13:57:41,643 - INFO - Server 'filesystem' initialized
+2026-12-16 13:57:41,645 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+Client does not support MCP Roots, using allowed directories set from server args: [ [32m'/workspace'[39m ]
+
+Connected to 3 server(s)
+Available tools: ['scrape_websites', 'extract_scraped_info', 'read_query', 'write_query', 'create_table', 'list_tables', 'describe_table', 'append_insight', 'read_file', 'read_text_file', 'read_media_file', 'read_multiple_files', 'write_file', 'edit_file', 'create_directory', 'list_directory', 'list_directory_with_sizes', 'directory_tree', 'move_file', 'search_files', 'get_file_info', 'list_allowed_directories']
+2026-12-16 13:57:41,658 - INFO - Executing tool 'write_query' on server 'sqlite' (attempt 1/3)
+2026-12-16 13:57:41,663 - INFO - ✓ Data extraction tables initialized
+Data extraction enabled
+
+MCP Chatbot with Data Extraction Started!
+Type your queries, 'show data' to view stored data, or 'quit' to exit.
+
+Query: Compare cloudrift ai and deepinfra's costs for deepseek v3
+2026-12-16 13:57:44,836 - INFO - HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-16 13:57:44,866 - INFO - Executing tool 'extract_scraped_info' on server 'llm_inference' (attempt 1/3)
+2026-12-16 13:57:44,867 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2026-12-16 13:57:44,867 - __main__ - INFO - Extracting information for identifier: cloudrift
+2026-12-16 13:57:44,868 - __main__ - INFO - Files in scraped_content: ['together_markdown.txt', 'together_html.txt', 'DeepInfra_markdown.txt', 'DeepInfra_html.txt', 'fireworks_html.txt', 'CloudRift_markdown.txt', 'deepinfra_html.txt', 'scraped_metadata.json', 'CloudRift_html.txt', 'deepinfra_markdown.txt', 'cloudrift_html.txt', 'fireworks_markdown.txt', 'cloudrift_markdown.txt']
+2026-12-16 13:57:44,868 - __main__ - INFO - Checking metadata file: scraped_content/scraped_metadata.json
+2026-12-16 13:57:44,873 - INFO - Executing tool 'extract_scraped_info' on server 'llm_inference' (attempt 1/3)
+2026-12-16 13:57:44,874 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2026-12-16 13:57:44,875 - __main__ - INFO - Extracting information for identifier: deepinfra
+2026-12-16 13:57:44,875 - __main__ - INFO - Files in scraped_content: ['together_markdown.txt', 'together_html.txt', 'DeepInfra_markdown.txt', 'DeepInfra_html.txt', 'fireworks_html.txt', 'CloudRift_markdown.txt', 'deepinfra_html.txt', 'scraped_metadata.json', 'CloudRift_html.txt', 'deepinfra_markdown.txt', 'cloudrift_html.txt', 'fireworks_markdown.txt', 'cloudrift_markdown.txt']
+2026-12-16 13:57:44,875 - __main__ - INFO - Checking metadata file: scraped_content/scraped_metadata.json
+2026-12-16 13:57:53,121 - INFO - HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 200 OK"
+**CloudRift doesn't sell DeepSeek V3 per token, so there's no direct per-token price to compare.** CloudRift rents GPUs by the hour, and DeepInfra charges per million tokens. The only way to compare them is to estimate the cost of self-hosting on CloudRift GPUs, and that needs throughput numbers I don't have.
+
+**DeepInfra (DeepSeek-V3, per 1M tokens)**
+- Standard: $0.32 input / $0.89 output
+- Flex tier (0.8×): $0.256 input / $0.712 output. Flex requests can queue or fail when the model is busy.
+- Zero data retention, 163,840-token context, function calling and JSON output supported.
+
+**CloudRift (GPU-hour rates, relevant only if you self-host)**
+- The model is 671B parameters, so it needs multiple high-memory GPUs. At FP8 the weights alone are about 671 GB.
+- 8× H200 (141 GB each) on-demand: 8 × $3.50 = $28/hr, about $20,440 for a 730-hour month. On a 1-month reservation: 8 × $3.15 = $25.20/hr, about $18,400/month.
+- 4× B200 (180 GB each, 720 GB total) on-demand: 4 × $6.00 = $24/hr, about $17,520/month. This is a tight fit for FP8 weights, so it may need a 4-bit quantization.
+- 8× B300 (288 GB each) on-demand: 8 × $7.00 = $56/hr, about $40,880/month. This is well above the H200 option.
+
+**Rough break-even:** At $28/hr (8× H200 on-demand), matching DeepInfra's $0.89 per 1M output tokens would require about 31 million output tokens per hour sustained, roughly 8,700 tokens/sec. That's only achievable with heavy batching at high utilization. For occasional or bursty traffic, DeepInfra's per-token pricing is almost certainly cheaper. Self-hosting on CloudRift only makes sense at very high, steady volume, and you'd also need engineering time to run it.
+
+To get a real cost-per-token comparison, I'd need a throughput benchmark for DeepSeek-V3 on the GPU configuration you're considering, plus your expected monthly input and output token volumes. With those I can calculate the break-even point.
+2026-12-16 13:58:01,298 - INFO - HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-16 13:58:01,327 - INFO - Structured extraction stop_reason=max_tokens
+2026-12-16 13:58:01,327 - INFO - Structured extraction content blocks=2
+2026-12-16 13:58:01,327 - INFO - Structured extraction block type=thinking
+2026-12-16 13:58:01,327 - INFO - Structured extraction block type=text
+2026-12-16 13:58:01,327 - INFO - Structured extraction response length=2905
+2026-12-16 13:58:01,327 - WARNING - Structured extraction may be truncated (max_tokens reached)
+2026-12-16 13:58:01,327 - INFO - Structured extraction raw response: '{\n  "plans": [\n    {\n      "company_name": "DeepInfra",\n      "plan_name": "DeepSeek-V3 Standard",\n      "input_tokens": 0.32,\n      "output_tokens": 0.89,\n      "currency": "USD",\n      "billing_period": "per million tokens",\n      "features": [\n        "Zero data retention",\n        "163,840-token context",\n        "Function calling supported",\n        "JSON output supported"\n      ],\n      "limitations": "Prices are per 1M tokens as stated in the source. The source gives no other limitations for this tier."\n    },\n    {\n      "company_name": "DeepInfra",\n      "plan_name": "DeepSeek-V3 Flex tier (0.8x)",\n      "input_tokens": 0.256,\n      "output_tokens": 0.712,\n      "currency": "USD",\n      "billing_period": "per million tokens",\n      "features": [\n        "Zero data retention",\n        "163,840-token context",\n        "Function calling supported",\n        "JSON output supported"\n      ],\n      "limitations": "Flex requests can queue or fail when the model is busy. The source describes this tier as 0.8x the standard price."\n    },\n    {\n      "company_name": "CloudRift",\n      "plan_name": "8x H200 (141 GB each), on-demand",\n      "input_tokens": null,\n      "output_tokens": null,\n      "currency": "USD",\n      "billing_period": "hourly",\n      "features": [\n        "8x H200 GPUs, 141 GB each",\n        "$3.50 per GPU-hour, $28/hr total",\n        "About $20,440 for a 730-hour month"\n      ],\n      "limitations": "GPU-hour rate, not a per-token price, so no token rates are given. The monthly figure assumes 730 hours. The source states the total is about $20,440 but does not state a per-token equivalent. The source says the model at FP8 needs about 671 GB for weights alone."\n    },\n    {\n      "company_name": "CloudRift",\n      "plan_name": "8x H200 (141 GB each), 1-month reservation",\n      "input_tokens": null,\n      "output_tokens": null,\n      "currency": "USD",\n      "billing_period": "hourly",\n      "features": [\n        "8x H200 GPUs, 141 GB each",\n        "$3.15 per GPU-hour, $25.20/hr total",\n        "About $18,400 per month"\n      ],\n      "limitations": "GPU-hour rate, not a per-token price, so no token rates are given. The source states the monthly figure as about $18,400 without giving the hours assumed."\n    },\n    {\n      "company_name": "CloudRift",\n      "plan_name": "4x B200 (180 GB each, 720 GB total), on-demand",\n      "input_tokens": null,\n      "output_tokens": null,\n      "currency": "USD",\n      "billing_period": "hourly",\n      "features": [\n        "4x B200 GPUs, 180 GB each (720 GB total)",\n        "$6.00 per GPU-hour, $24/hr total",\n        "About $17,520 per month"\n      ],\n      "limitations": "GPU-hour rate, not a per-token price, so no token rates are given. The source says 720 GB is a tight fit for FP8 weights and may need 4-bit quantization. The monthly figure assumes 730 hours."\n    },\n    {\n      "company_name": "C'
+2026-12-16 13:58:01,328 - INFO - Raw extraction response: '{\n  "plans": [\n    {\n      "company_name": "DeepInfra",\n      "plan_name": "DeepSeek-V3 Standard",\n      "input_tokens": 0.32,\n      "output_tokens": 0.89,\n      "currency": "USD",\n      "billing_period": "per million tokens",\n      "features": [\n        "Zero data retention",\n        "163,840-token context",\n        "Function calling supported",\n        "JSON output supported"\n      ],\n      "limitations": "Prices are per 1M tokens as stated in the source. The source gives no other limitations for this tier."\n    },\n    {\n      "company_name": "DeepInfra",\n      "plan_name": "DeepSeek-V3 Flex tier (0.8x)",\n      "input_tokens": 0.256,\n      "output_tokens": 0.712,\n      "currency": "USD",\n      "billing_period": "per million tokens",\n      "features": [\n        "Zero data retention",\n        "163,840-token context",\n        "Function calling supported",\n        "JSON output supported"\n      ],\n      "limitations": "Flex requests can queue or fail when the model is busy. The source describes this tier as 0.8x the standard price."\n    },\n    {\n      "company_name": "CloudRift",\n      "plan_name": "8x H200 (141 GB each), on-demand",\n      "input_tokens": null,\n      "output_tokens": null,\n      "currency": "USD",\n      "billing_period": "hourly",\n      "features": [\n        "8x H200 GPUs, 141 GB each",\n        "$3.50 per GPU-hour, $28/hr total",\n        "About $20,440 for a 730-hour month"\n      ],\n      "limitations": "GPU-hour rate, not a per-token price, so no token rates are given. The monthly figure assumes 730 hours. The source states the total is about $20,440 but does not state a per-token equivalent. The source says the model at FP8 needs about 671 GB for weights alone."\n    },\n    {\n      "company_name": "CloudRift",\n      "plan_name": "8x H200 (141 GB each), 1-month reservation",\n      "input_tokens": null,\n      "output_tokens": null,\n      "currency": "USD",\n      "billing_period": "hourly",\n      "features": [\n        "8x H200 GPUs, 141 GB each",\n        "$3.15 per GPU-hour, $25.20/hr total",\n        "About $18,400 per month"\n      ],\n      "limitations": "GPU-hour rate, not a per-token price, so no token rates are given. The source states the monthly figure as about $18,400 without giving the hours assumed."\n    },\n    {\n      "company_name": "CloudRift",\n      "plan_name": "4x B200 (180 GB each, 720 GB total), on-demand",\n      "input_tokens": null,\n      "output_tokens": null,\n      "currency": "USD",\n      "billing_period": "hourly",\n      "features": [\n        "4x B200 GPUs, 180 GB each (720 GB total)",\n        "$6.00 per GPU-hour, $24/hr total",\n        "About $17,520 per month"\n      ],\n      "limitations": "GPU-hour rate, not a per-token price, so no token rates are given. The source says 720 GB is a tight fit for FP8 weights and may need 4-bit quantization. The monthly figure assumes 730 hours."\n    },\n    {\n      "company_name": "C'
+2026-12-16 13:58:01,328 - ERROR - Error extracting pricing data: Expecting ',' delimiter: line 74 column 6 (char 2873)
+Traceback (most recent call last):
+  File "/workspace/starter_client.py", line 276, in extract_and_store_data
+    pricing_data = json.loads(cleaned)
+  File "/usr/local/lib/python3.13/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.13/json/decoder.py", line 344, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/json/decoder.py", line 360, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Unterminated string starting at: line 76 column 23 (char 2903)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/starter_client.py", line 283, in extract_and_store_data
+    pricing_data = json.loads(match.group(0))
+  File "/usr/local/lib/python3.13/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.13/json/decoder.py", line 344, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/json/decoder.py", line 360, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Expecting ',' delimiter: line 74 column 6 (char 2873)
+
+
+
+Query: quit
+
+Script done on 2026-12-16 13:58:33+00:00 [COMMAND_EXIT_CODE="0"]

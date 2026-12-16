@@ -1,0 +1,67 @@
+warning: `VIRTUAL_ENV=/opt/venv` does not match the project environment path `.venv` and will be ignored; use `--active` to target the active environment instead
+2026-12-16 14:51:08,943 - INFO - Server 'llm_inference' initialized
+2026-12-16 14:51:10,477 - INFO - Server 'sqlite' initialized
+Secure MCP Filesystem Server running on stdio
+2026-12-16 14:51:11,758 - INFO - Server 'filesystem' initialized
+2026-12-16 14:51:11,760 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+Client does not support MCP Roots, using allowed directories set from server args: [ '/workspace' ]
+2026-12-16 14:51:11,773 - INFO - Executing tool 'write_query' on server 'sqlite' (attempt 1/3)
+2026-12-16 14:51:11,777 - INFO - ✓ Data extraction tables initialized
+
+Connected to 3 server(s)
+Available tools: ['scrape_websites', 'extract_scraped_info', 'read_query', 'write_query', 'create_table', 'list_tables', 'describe_table', 'append_insight', 'read_file', 'read_text_file', 'read_media_file', 'read_multiple_files', 'write_file', 'edit_file', 'create_directory', 'list_directory', 'list_directory_with_sizes', 'directory_tree', 'move_file', 'search_files', 'get_file_info', 'list_allowed_directories']
+Data extraction enabled
+
+MCP Chatbot with Data Extraction Started!
+Type your queries, 'show data' to view stored data, or 'quit' to exit.
+
+Query: 2026-12-16 14:51:18,003 - INFO - Executing tool 'read_query' on server 'sqlite' (attempt 1/3)
+
+Recently Stored Data:
+==================================================
+
+Pricing Plans:
+  • DeepInfra: DeepSeek-V3
+    Input: $0.38 | Output: $0.89 USD
+    Pricing unit: per token as stated; likely per million tokens
+  • DeepInfra: DeepSeek-V3 (deepseek-ai/DeepSeek-V3), Flex tier
+    Input: $0.256 | Output: $0.712 Not specified
+    Pricing unit: per million tokens
+  • DeepInfra: DeepSeek-V3 (deepseek-ai/DeepSeek-V3), default tier
+    Input: $0.32 | Output: $0.89 Not specified
+    Pricing unit: per million tokens
+  • CloudRift: H200 SXM GPU rental
+    No token prices recorded.
+    Pricing basis: hourly (GPU or other non-token pricing)
+  • DeepInfra: DeepSeek-V3 standard pricing
+    Input: $0.32 | Output: $0.89 USD
+    Pricing unit: per million tokens
+==================================================
+
+Query: 2026-12-16 14:51:44,728 - INFO - HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-16 14:51:44,762 - INFO - Executing tool 'extract_scraped_info' on server 'llm_inference' (attempt 1/3)
+2026-12-16 14:51:44,764 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2026-12-16 14:51:44,764 - __main__ - INFO - Extracting information for identifier: DeepInfra
+2026-12-16 14:51:44,764 - __main__ - INFO - Files in scraped_content: ['together_markdown.txt', 'together_html.txt', 'DeepInfra_markdown.txt', 'DeepInfra_html.txt', 'fireworks_html.txt', 'CloudRift_markdown.txt', 'deepinfra_html.txt', 'scraped_metadata.json', 'CloudRift_html.txt', 'deepinfra_markdown.txt', 'cloudrift_html.txt', 'fireworks_markdown.txt', 'cloudrift_markdown.txt']
+2026-12-16 14:51:44,764 - __main__ - INFO - Checking metadata file: scraped_content/scraped_metadata.json
+2026-12-16 14:51:47,474 - INFO - HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-16 14:51:50,235 - INFO - HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-16 14:51:50,236 - INFO - Structured extraction stop_reason=end_turn
+2026-12-16 14:51:50,236 - INFO - Structured extraction content blocks=2
+2026-12-16 14:51:50,236 - INFO - Structured extraction block type=thinking
+2026-12-16 14:51:50,236 - INFO - Structured extraction block type=text
+2026-12-16 14:51:50,236 - INFO - Structured extraction response length=864
+2026-12-16 14:51:50,236 - INFO - Structured extraction raw response: '{\n  "plans": [\n    {\n      "company_name": "DeepInfra",\n      "plan_name": "DeepSeek-V3 default tier",\n      "input_tokens": 0.32,\n      "output_tokens": 0.89,\n      "currency": "USD",\n      "billing_period": "per million tokens",\n      "features": [\n        "Standard default pricing tier"\n      ],\n      "limitations": "Scraped 2026-12-16; prices may change. Verify at https://deepinfra.com/deepseek-ai/DeepSeek-V3"\n    },\n    {\n      "company_name": "DeepInfra",\n      "plan_name": "DeepSeek-V3 Flex tier",\n      "input_tokens": 0.256,\n      "output_tokens": 0.712,\n      "currency": "USD",\n      "billing_period": "per million tokens",\n      "features": [\n        "Batch and async jobs",\n        "Priced at 0.8x default tier"\n      ],\n      "limitations": "Requests can queue or fail when busy. Scraped 2026-12-16; verify current prices at source."\n    }\n  ]\n}'
+2026-12-16 14:51:50,236 - INFO - Raw extraction response: '{\n  "plans": [\n    {\n      "company_name": "DeepInfra",\n      "plan_name": "DeepSeek-V3 default tier",\n      "input_tokens": 0.32,\n      "output_tokens": 0.89,\n      "currency": "USD",\n      "billing_period": "per million tokens",\n      "features": [\n        "Standard default pricing tier"\n      ],\n      "limitations": "Scraped 2026-12-16; prices may change. Verify at https://deepinfra.com/deepseek-ai/DeepSeek-V3"\n    },\n    {\n      "company_name": "DeepInfra",\n      "plan_name": "DeepSeek-V3 Flex tier",\n      "input_tokens": 0.256,\n      "output_tokens": 0.712,\n      "currency": "USD",\n      "billing_period": "per million tokens",\n      "features": [\n        "Batch and async jobs",\n        "Priced at 0.8x default tier"\n      ],\n      "limitations": "Requests can queue or fail when busy. Scraped 2026-12-16; verify current prices at source."\n    }\n  ]\n}'
+2026-12-16 14:51:50,236 - INFO - Executing tool 'write_query' on server 'sqlite' (attempt 1/3)
+2026-12-16 14:51:50,241 - INFO - Executing tool 'write_query' on server 'sqlite' (attempt 1/3)
+2026-12-16 14:51:50,244 - INFO - Stored 2 pricing plans
+DeepInfra charges **$0.32 per 1M input tokens** and **$0.89 per 1M output tokens** for DeepSeek-V3 on the default tier.
+
+They also offer a Flex tier at 0.8× that price: $0.256 input and $0.712 output per 1M tokens. Flex is meant for batch and async jobs that can wait, since requests can queue or fail when the model is busy.
+
+This comes from a scrape of the model page, which was captured on 2026-12-16. Prices can change, so check https://deepinfra.com/deepseek-ai/DeepSeek-V3 before you budget around these numbers.
+
+
+
+Query: 
