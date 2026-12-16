@@ -1,0 +1,304 @@
+Pricing
+
+# GPU Rental Pricing
+
+Transparent pricing for GPU instances including RTX 4090, RTX 5090, RTX PRO 6000 and more. Use our calculator to estimate monthly costs for your AI workloads.
+
+[Launch Console](https://console.cloudrift.ai/console) [Contact Us](https://www.cloudrift.ai/pricing#contact)
+
+Compare GPUs
+
+## Complete GPU Pricing Chart
+
+Compare GPU rental costs across NVIDIA and AMD models, from the RTX 4090 and RTX 5090 up to the B300, the GB200 and GB300 NVL72 racks, and AMD MI350X. On-demand and reserved pricing for AI training and inference workloads.
+
+- ### NVIDIA GB300 NVL72
+
+288 GB VRAM
+
+
+
+On-DemandUpon request
+
+
+
+1 MonthUpon request
+
+
+
+3 MonthUpon request
+
+
+[Request](https://www.cloudrift.ai/contact?gpu=NVIDIA+GB300+NVL72)
+- ### NVIDIA GB200 NVL72
+
+186 GB VRAM
+
+
+
+On-DemandUpon request
+
+
+
+1 MonthUpon request
+
+
+
+3 MonthUpon request
+
+
+[Request](https://www.cloudrift.ai/contact?gpu=NVIDIA+GB200+NVL72)
+- ### NVIDIA B300 SXM
+
+288 GB VRAM
+
+
+
+On-Demand$7.00
+
+
+
+1 Month$6.30
+
+
+
+3 Month$5.95
+
+
+[Request](https://www.cloudrift.ai/contact?gpu=NVIDIA+B300+SXM)
+- ### NVIDIA B200 SXM
+
+180 GB VRAM
+
+
+
+On-Demand$6.00
+
+
+
+1 Month$5.40
+
+
+
+3 Month$5.10
+
+
+[Request](https://www.cloudrift.ai/contact?gpu=NVIDIA+B200+SXM)
+- ### [NVIDIA H200 SXM](https://www.cloudrift.ai/h200)
+
+141 GB VRAM
+
+
+
+On-Demand$3.50
+
+
+
+1 Month$3.15
+
+
+
+3 Month$2.98
+
+
+[Request](https://www.cloudrift.ai/contact?gpu=NVIDIA+H200+SXM)
+- ### NVIDIA H100 SXM
+
+80 GB VRAM
+
+
+
+On-Demand$3.00
+
+
+
+1 Month$2.70
+
+
+
+3 Month$2.55
+
+
+[Request](https://www.cloudrift.ai/contact?gpu=NVIDIA+H100+SXM)
+- ### [NVIDIA A100 SXM](https://www.cloudrift.ai/a100)
+
+40 GB VRAM
+
+
+
+On-Demand$1.49
+
+
+
+1 Month$1.34
+
+
+
+3 Month$1.27
+
+
+[Rent](https://console.cloudrift.ai/console)
+- ### [NVIDIA RTX PRO 6000](https://www.cloudrift.ai/rtxpro6000)
+
+96 GB VRAM
+
+
+
+On-Demand$1.99
+
+
+
+1 Month$1.79
+
+
+
+3 Month$1.69
+
+
+[Request](https://www.cloudrift.ai/contact?gpu=NVIDIA+RTX+PRO+6000)
+- ### [NVIDIA RTX 5090](https://www.cloudrift.ai/rtx5090)
+
+32 GB VRAM
+
+
+
+On-Demand$0.89
+
+
+
+1 Month$0.80
+
+
+
+3 Month$0.76
+
+
+[Rent](https://console.cloudrift.ai/console)
+- ### [NVIDIA RTX 4090](https://www.cloudrift.ai/rtx4090)
+
+24 GB VRAM
+
+
+
+On-Demand$0.36
+
+
+
+1 Month$0.32
+
+
+
+3 Month$0.31
+
+
+[Rent](https://console.cloudrift.ai/console)
+- ### [AMD MI350X](https://www.cloudrift.ai/mi350x)
+
+288 GB VRAM
+
+
+
+On-Demand$4.00
+
+
+
+1 Month$3.60
+
+
+
+3 Month$3.40
+
+
+[Request](https://www.cloudrift.ai/contact?gpu=AMD+MI350X)
+
+| Model | On-Demand | 1 Month | 3 Month | VRAM | Rent or request |
+| --- | --- | --- | --- | --- | --- |
+| NVIDIA GB300 NVL72 | Upon request | Upon request | Upon request | 288 GB | [Request](https://www.cloudrift.ai/contact?gpu=NVIDIA+GB300+NVL72) |
+| NVIDIA GB200 NVL72 | Upon request | Upon request | Upon request | 186 GB | [Request](https://www.cloudrift.ai/contact?gpu=NVIDIA+GB200+NVL72) |
+| NVIDIA B300 SXM | $7.00 | $6.30 | $5.95 | 288 GB | [Request](https://www.cloudrift.ai/contact?gpu=NVIDIA+B300+SXM) |
+| NVIDIA B200 SXM | $6.00 | $5.40 | $5.10 | 180 GB | [Request](https://www.cloudrift.ai/contact?gpu=NVIDIA+B200+SXM) |
+| [NVIDIA H200 SXM](https://www.cloudrift.ai/h200) | $3.50 | $3.15 | $2.98 | 141 GB | [Request](https://www.cloudrift.ai/contact?gpu=NVIDIA+H200+SXM) |
+| NVIDIA H100 SXM | $3.00 | $2.70 | $2.55 | 80 GB | [Request](https://www.cloudrift.ai/contact?gpu=NVIDIA+H100+SXM) |
+| [NVIDIA A100 SXM](https://www.cloudrift.ai/a100) | $1.49 | $1.34 | $1.27 | 40 GB | [Rent](https://console.cloudrift.ai/console) |
+| [NVIDIA RTX PRO 6000](https://www.cloudrift.ai/rtxpro6000) | $1.99 | $1.79 | $1.69 | 96 GB | [Request](https://www.cloudrift.ai/contact?gpu=NVIDIA+RTX+PRO+6000) |
+| [NVIDIA RTX 5090](https://www.cloudrift.ai/rtx5090) | $0.89 | $0.80 | $0.76 | 32 GB | [Rent](https://console.cloudrift.ai/console) |
+| [NVIDIA RTX 4090](https://www.cloudrift.ai/rtx4090) | $0.36 | $0.32 | $0.31 | 24 GB | [Rent](https://console.cloudrift.ai/console) |
+| [AMD MI350X](https://www.cloudrift.ai/mi350x) | $4.00 | $3.60 | $3.40 | 288 GB | [Request](https://www.cloudrift.ai/contact?gpu=AMD+MI350X) |
+
+On-demand and reserved GPU pricing, in US dollars per GPU per hour.
+
+Prices can fluctuate. Availability varies by demand and region.
+
+Estimate Costs
+
+## GPU Rental Calculator
+
+Calculate GPU rental costs in real-time. Compare on-demand and reserved pricing to optimize your cloud GPU budget.
+
+### Configuration
+
+Select GPU Model
+
+Choose Reservation Period
+
+Number of GPUs
+
+1 GPU
+
+Hours per Month
+
+Typical: 730 hours/month (24/7) · Max: 8,760 hours/year
+
+### Pricing Summary
+
+$262.80
+
+Total Cost
+
+Rate per GPU:$0.36/hr
+
+Duration:730 hours
+
+GPUs:1
+
+Effective rate:$0.36/hr per GPU
+
+[Rent this setup](https://console.cloudrift.ai/console)
+
+Save More
+
+## Save with Reservation Plans
+
+Choose from flexible reservation options to optimize costs for AI training on NVIDIA GPUs and other deep learning workloads. 1 week, 1 month, and 3 month reservations can be selected directly in the console. For 1-year reservations with an even higher discount, contact us.
+
+[Reach Out](https://www.cloudrift.ai/pricing#contact)
+
+Pricing FAQ
+
+## Common Questions About Pricing
+
+Per-GPU hourly rates are shown in the pricing table above. Entry-tier consumer GPUs like RTX 4090 sit at the low end. A row offers Rent when a node is free right now and Request when none is. GB300 NVL72 and GB200 NVL72 are priced on request. Rates update from live capacity.
+
+For inference workloads that fit in 24GB of VRAM, RTX 4090 is typically the lowest hourly rate among the GPUs in the table above. For larger models, RTX 5090 and RTX PRO 6000 deliver better cost per token. CloudRift adds new capacity regularly, and older models such as NVIDIA V100 can be a more cost-effective fit for certain workflows. Contact us if your workload may suit a GPU not listed above. See our [LLM inference benchmarks](https://www.cloudrift.ai/blog/benchmarking-rtx-gpus-for-llm-inference) for throughput numbers.
+
+Hourly rental is cheaper than buying when GPU utilization stays below roughly 40 to 50 percent of the depreciation window of the hardware. For continuous workloads above that, reserved capacity or owned hardware tends to win on total cost. CloudRift offers both hourly rates and multi-month reservations so you can match the billing model to actual utilization.
+
+CloudRift lists transparent per-GPU per-hour pricing with no minimum spend and no egress charges. Billing is per second of active runtime, similar to RunPod and Lambda. Hyperscaler GPU instances on AWS, GCP, and Azure typically run several times higher per hour at list price and require longer reservation commitments for discounts. The [cloud GPU price comparison](https://www.cloudrift.ai/cloud-gpu-pricing-comparison) puts the current AWS, Azure, Google Cloud, RunPod and Lambda rates next to ours, card by card. For a specific comparison against another provider, contact us with the GPU type and duration you are evaluating.
+
+On-demand is pay-as-you-go billed by the second while the instance is running. Reserved locks a specific GPU type for a fixed duration of 1 week, 1 month, 3 months, or 1 year at a lower hourly rate, paid upfront. Reserved capacity is the right choice when utilization is high and predictable.
+
+Yes. On-demand instances have no minimum duration and bill in per-second increments while the instance is running. You can spin up a GPU for a few minutes of testing and pay only for that runtime.
+
+Billing starts when the VM reports ready, not when you click launch, and stops the moment you terminate, even if the node is still cleaning up. If a VM never starts, the hold on your balance is returned and nothing is charged. Paused VMs keep their GPU allocated and keep billing.
+
+The hourly price covers compute, the attached local storage shown in the pricing table, networking, and standard support. There are no separate egress, ingress, or API-call charges on CloudRift.
+
+For GPU rentals that aren't available in the console (such as the NVIDIA H100), we may still be able to help. Reach out [on Discord](https://discord.com/invite/u8YZZJXdnr) or via our contact form with your requirements and we'll work with you to find a solution.
+
+Get in touch
+
+## Ready to get started?
+
+Get in touch with our team to discuss your requirements and find the right solution for your infrastructure.
+
+[Contact Us](https://www.cloudrift.ai/contact)

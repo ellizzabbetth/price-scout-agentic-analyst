@@ -1,0 +1,104 @@
+{
+  "CloudRift": {
+    "provider_name": "CloudRift",
+    "url": "https://www.cloudrift.ai/pricing",
+    "domain": "www.cloudrift.ai",
+    "scraped_at": "2026-12-16T11:49:48.769750",
+    "formats": [
+      "markdown",
+      "html"
+    ],
+    "success": true,
+    "content_files": {
+      "markdown": "CloudRift_markdown.txt",
+      "html": "CloudRift_html.txt"
+    },
+    "title": "GPU Rental Prices per Hour: Rates & Calculator | CloudRift",
+    "description": "GPU rental prices per hour for NVIDIA B300, B200, H200, H100, A100, RTX PRO 6000, RTX 5090, RTX 4090 and AMD MI350X. On-demand and reserved rates and a monthly cost calculator."
+  },
+  "DeepInfra": {
+    "provider_name": "DeepInfra",
+    "url": "https://deepinfra.com/deepseek-ai/DeepSeek-V3",
+    "domain": "deepinfra.com",
+    "scraped_at": "2026-12-16T11:49:50.818353",
+    "formats": [
+      "markdown",
+      "html"
+    ],
+    "success": true,
+    "content_files": {
+      "markdown": "DeepInfra_markdown.txt",
+      "html": "DeepInfra_html.txt"
+    },
+    "title": "DeepSeek V3 API | DeepInfra",
+    "description": "DeepSeek-V3, a strong Mixture-of-Experts (MoE) language model with 671B total parameters with 37B activated for each token. To achieve efficient inference and cost-effective training, DeepSeek-V3 adopts Multi-head Latent Attention (MLA) and DeepSeekMoE architectures, which were thoroughly validated in DeepSeek-V2. Try out API on the Web."
+  },
+  "cloudrift": {
+    "provider_name": "cloudrift",
+    "url": "https://www.cloudrift.ai/inference",
+    "domain": "www.cloudrift.ai",
+    "scraped_at": "2026-12-16T14:01:55.408360",
+    "formats": [
+      "markdown",
+      "html"
+    ],
+    "success": true,
+    "content_files": {
+      "markdown": "cloudrift_markdown.txt",
+      "html": "cloudrift_html.txt"
+    },
+    "title": "Sovereign Inference API for Open Models | CloudRift",
+    "description": "Deploy Llama 4, DeepSeek-V3 and other open models on sovereign infrastructure with full data residency. OpenAI-compatible API, no vendor lock-in."
+  },
+  "deepinfra": {
+    "provider_name": "deepinfra",
+    "url": "https://deepinfra.com/pricing",
+    "domain": "deepinfra.com",
+    "scraped_at": "2026-12-16T14:01:55.914868",
+    "formats": [
+      "markdown",
+      "html"
+    ],
+    "success": true,
+    "content_files": {
+      "markdown": "deepinfra_markdown.txt",
+      "html": "deepinfra_html.txt"
+    },
+    "title": "Simple Pricing | Machine Learning Infrastructure | DeepInfra",
+    "description": "We provide only pay-what-you-use pricing with no long-term contracts or upfront costs for our machine learning models and infrastructure. Learn more!"
+  },
+  "together": {
+    "provider_name": "together",
+    "url": "https://www.together.ai/pricing",
+    "domain": "www.together.ai",
+    "scraped_at": "2026-12-16T14:01:56.813429",
+    "formats": [
+      "markdown",
+      "html"
+    ],
+    "success": true,
+    "content_files": {
+      "markdown": "together_markdown.txt",
+      "html": "together_html.txt"
+    },
+    "title": "Pricing | Together AI",
+    "description": "Transparent, flexible pricing across serverless inference, dedicated endpoints, fine-tuning, and GPU clusters. Pay as you go and scale on demand."
+  },
+  "fireworks": {
+    "provider_name": "fireworks",
+    "url": "https://fireworks.ai/pricing",
+    "domain": "fireworks.ai",
+    "scraped_at": "2026-12-16T14:01:57.473721",
+    "formats": [
+      "markdown",
+      "html"
+    ],
+    "success": true,
+    "content_files": {
+      "markdown": "fireworks_markdown.txt",
+      "html": "fireworks_html.txt"
+    },
+    "title": "Pricing | Fireworks",
+    "description": "Fireworks pricing for inference, training, and Nexus. Pay per token on Serverless, reserve throughput as you scale, or run in your own cloud. See every rate."
+  }
+}

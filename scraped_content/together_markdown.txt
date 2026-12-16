@@ -1,0 +1,491 @@
+INFERENCE
+
+- [Serverless Inference](https://www.together.ai/pricing#serverless-inference) [Provisioned Throughput](https://www.together.ai/pricing#provisioned-throughput) [Dedicated Inference](https://www.together.ai/pricing#dedicated-inference)
+
+Compute
+
+- [GPU Clusters](https://www.together.ai/pricing#gpu-clusters) [Sandbox](https://www.together.ai/pricing#sandbox) [Managed Storage](https://www.together.ai/pricing#manage-storage)
+
+Model Shaping
+
+- [Post-Training](https://www.together.ai/pricing#post-training) [Fine-Tuning](https://www.together.ai/pricing#fine-tuning)
+
+Need help choosing?
+
+Our team can help you find the best fit for your needs.
+
+[Contact us](https://www.together.ai/contact-sales)
+
+# Pricing
+
+## Serverless Inference
+
+Most teams start with serverless inference and move to dedicated endpoints at scale.
+
+Thank you! Your submission has been received!
+
+Oops! Something went wrong while submitting the form.
+
+Price per 1M tokens
+
+Batch API price
+
+| Model | Input | output |
+| --- | --- | --- |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69b181584866b47e437165a8_ZAI-stroke.svg)\<br>\<br>GLM-5.3](https://www.together.ai/models/glm-5-3) | $1.26<br>$0.234<br>(cached) | $3.96 |
+| ![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69b181584866b47e437165a8_ZAI-stroke.svg)<br>GLM-5.3<br>![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6aee06b688fd83657ad029fe_us.svg)<br>US geo-pinned | $1.75<br>$0.325 (cached) | $5.50 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a17ed22ed7519e3d3e806e_MoonshotAI.svg)\<br>\<br>Kimi K3.1 Pro](https://www.together.ai/models/kimi-k3-1-pro) | $2.00<br>$0.20<br>(cached) | $10.00 |
+| ![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a17ed22ed7519e3d3e806e_MoonshotAI.svg)<br>Kimi K3.1 Pro<br>![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6aee06b688fd83657ad029fe_us.svg)<br>US geo-pinned | $2.50<br>$0.25 (cached) | $12.50 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6a57bd23f38eb2b7b0b2469e_logo.svg.png)\<br>\<br>Inkling 2 Small](https://www.together.ai/models/inkling-2-small) | $0.30<br>$0.03<br>(cached) | $1.00 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a18317271d489552805214_Deepseek.svg)\<br>\<br>DeepSeek V4.1 Flash 1214](https://www.together.ai/models/deepseek-v4-1-flash-1214) | $0.24<br>$0.0048<br>(cached) | $0.96 |
+| [![Blue geometric shape formed by three rounded arrows forming a triangle in white background.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6a7c7eea1036d0694adcc155_1.png)\<br>\<br>Qwen3.8 Flash](https://www.together.ai/models/qwen3-8-flash) | $0.15 | $0.47 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a0be16275a25be8ee4ec65_Meta.svg)\<br>\<br>Muse Spark Open 816B A42B](https://www.together.ai/models/muse-spark-open) | $1.25<br>$0.15<br>(cached) | $4.25 |
+| [![The word 'Reflection' in dark green font next to two circles, one outlined and one solid.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6ad22996d5ded3993f68d9ac_Reflection_Logo_Square_Transparent.png)\<br>\<br>Beam 1.0 501B A23B](https://www.together.ai/models/reflection-beam) | $0.40<br>$0.04<br>(cached) | $1.20 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a193e3bb88e5b26c2807f2_minimax.svg)\<br>\<br>MiniMax M3.1 Flash](https://www.together.ai/models/minimax-m3-1-flash) | $0.15<br>$0.015<br>(cached) | $0.60 |
+| ![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a193e3bb88e5b26c2807f2_minimax.svg)<br>MiniMax M3.1 Flash<br>![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6aee06b688fd83657ad029fe_us.svg)<br>US geo-pinned | $0.1875<br>$0.01875 (cached) | $0.75 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a18317271d489552805214_Deepseek.svg)\<br>\<br>DeepSeek V4.1 Flash 1017](https://www.together.ai/models/deepseek-v4-1-flash-1017) | $0.30<br>$0.006<br>(cached) | $1.20 |
+| ![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a18317271d489552805214_Deepseek.svg)<br>DeepSeek V4.1 Flash 1017<br>![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6aee06b688fd83657ad029fe_us.svg)<br>US geo-pinned | $0.375<br>$0.0075 (cached) | $1.50 |
+| ![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a18317271d489552805214_Deepseek.svg)<br>DeepSeek V4.1 Flash 1017<br>![](https://www.together.ai/pricing)<br>Fast | $0.60<br>$0.012 (cached) | $2.40 |
+| [![Blue geometric shape formed by three rounded arrows forming a triangle in white background.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6a7c7eea1036d0694adcc155_1.png)\<br>\<br>Qwen4 Max](https://www.together.ai/models/qwen4-max) | $1.50<br>$0.075<br>(cached) | $4.50 |
+| [![Abstract circular design with interlocking shapes in dark blue, light blue, and white, resembling a stylized yin-yang symbol.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6aff7fb4d245a3c93b56f0c3_Tencent_logo_smooth.svg)\<br>\<br>Tencent Hy4](https://www.together.ai/models/tencent-hy4) | $0.83<br>$0.042<br>(cached) | $2.50 |
+| [![Six white squares arranged in a stepped pattern ascending from bottom left to top right.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6ad0ef07ca5051f947c5b1ac_StepFun_Logo_%E5%8D%95%E7%8B%AC%E5%9B%BE%E5%BD%A2_%E9%BB%91.svg)\<br>\<br>Step 5](https://www.together.ai/models/step-5) | $1.00<br>$0.10<br>(cached) | $2.70 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69b181584866b47e437165a8_ZAI-stroke.svg)\<br>\<br>GLM-5.3-Flash](https://www.together.ai/models/glm-5-3-flash) | $0.15<br>$0.03<br>(cached) | $0.50 |
+| ![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69b181584866b47e437165a8_ZAI-stroke.svg)<br>GLM-5.3-Flash<br>![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6aee06b688fd83657ad029fe_us.svg)<br>US geo-pinned | $0.1875<br>$0.0375 (cached) | $0.625 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69b082ff05386260ab8c441f_nvidia-logo-vert-rgb-blk-no-reg-for-screen.svg)\<br>\<br>NVIDIA Nemotron 3.5 Super VL](https://www.together.ai/models/nemotron-3-5-super-vl) | $0.15<br>$0.02<br>(cached) | $0.50 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6ad2729414a993d5b17d256f_shape_transparent.png)\<br>\<br>Elorian Glimpse 1.0](https://www.together.ai/models/elorian-glimpse) | $0.60<br>$0.06<br>(cached) | $3.00 |
+| [![Electronic symbol of a phototransistor with an arrow indicating light input and a circular arc with arrows representing current flow inside a circle.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6aeb6e87e4db8b838ac4ba8a_ricursive_intelligence_logo%20(1).jpeg)\<br>\<br>Ripple-65B Preview](https://www.together.ai/models/ripple-65b-preview) | $0.20<br>$0.02<br>(cached) | $0.60 |
+| [![Blue geometric shape formed by three rounded arrows forming a triangle in white background.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6a7c7eea1036d0694adcc155_1.png)\<br>\<br>Qwen3.7-Max](https://www.together.ai/models/qwen37-max) | $2.50<br>$0.50<br>(cached) | $7.50 |
+| [![Blue geometric shape formed by three rounded arrows forming a triangle in white background.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6a7c7eea1036d0694adcc155_1.png)\<br>\<br>Qwen3.7-Plus](https://www.together.ai/models/qwen37-plus) | $0.32 | $1.28 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69b181584866b47e437165a8_ZAI-stroke.svg)\<br>\<br>GLM-5.2](https://www.together.ai/models/glm-52) | $1.40<br>$0.26<br>(cached) | $4.40 |
+| [![PrismML logo with a stylized prism and text.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6a56e9539f7f442e0b29b213_Untitled.png)\<br>\<br>Ternary Bonsai 27B](https://www.together.ai/models/prism-ml-ternary-bonsai-27b) | Free | Free |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a17ed22ed7519e3d3e806e_MoonshotAI.svg)\<br>\<br>Kimi K3](https://www.together.ai/models/kimi-k3) | $3.00<br>$0.30<br>(cached) | $15.00 |
+| ![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a17ed22ed7519e3d3e806e_MoonshotAI.svg)<br>Kimi K3<br>![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6aee06b688fd83657ad029fe_us.svg)<br>US geo-pinned | $3.75<br>$0.375 (cached) | $18.75 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a0be16275a25be8ee4ec65_Meta.svg)\<br>\<br>Muse Glimmer 30B](https://www.together.ai/models/muse-glimmer) | $0.35<br>$0.04<br>(cached) | $1.50 |
+| [![Blue geometric shape formed by three rounded arrows forming a triangle in white background.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6a7c7eea1036d0694adcc155_1.png)\<br>\<br>Qwen3.5 9B](https://www.together.ai/models/qwen3-5-9b) | $0.17 | $0.25 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a18317271d489552805214_Deepseek.svg)\<br>\<br>DeepSeek V4.1 Flash](https://www.together.ai/models/deepseek-v4-1-flash) | $0.30<br>$0.006<br>(cached) | $1.20 |
+| ![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a18317271d489552805214_Deepseek.svg)<br>DeepSeek V4.1 Flash<br>![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6aee06b688fd83657ad029fe_us.svg)<br>US geo-pinned | $0.375<br>$0.0075 (cached) | $1.50 |
+| [![Blue geometric shape formed by three rounded arrows forming a triangle in white background.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6a7c7eea1036d0694adcc155_1.png)\<br>\<br>Qwen3.6-Plus](https://www.together.ai/models/qwen36-plus) | $0.50 | $3.00 |
+
+Price per 1M tokens
+
+| Model | Input | output |
+| --- | --- | --- |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a17ed22ed7519e3d3e806e_MoonshotAI.svg)\<br>\<br>Kimi K3.1 Pro](https://www.together.ai/models/kimi-k3-1-pro) | $2.00<br>$0.20 (cached) | $10.00 |
+| ![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a17ed22ed7519e3d3e806e_MoonshotAI.svg)<br>Kimi K3.1 Pro<br>![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6aee06b688fd83657ad029fe_us.svg)<br>US geo-pinned | $2.50<br>$0.25 (cached) | $12.50 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6a57bd23f38eb2b7b0b2469e_logo.svg.png)\<br>\<br>Inkling 2 Small](https://www.together.ai/models/inkling-2-small) | $0.30<br>$0.03 (cached) | $1.00 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a18317271d489552805214_Deepseek.svg)\<br>\<br>DeepSeek V4.1 Flash 1214](https://www.together.ai/models/deepseek-v4-1-flash-1214) | $0.24<br>$0.0048 (cached) | $0.96 |
+| [![Blue geometric shape formed by three rounded arrows forming a triangle in white background.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6a7c7eea1036d0694adcc155_1.png)\<br>\<br>Qwen3.8 Flash](https://www.together.ai/models/qwen3-8-flash) | $0.15 | $0.47 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a0be16275a25be8ee4ec65_Meta.svg)\<br>\<br>Muse Spark Open 816B A42B](https://www.together.ai/models/muse-spark-open) | $1.25<br>$0.15 (cached) | $4.25 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a193e3bb88e5b26c2807f2_minimax.svg)\<br>\<br>MiniMax M3.1 Flash](https://www.together.ai/models/minimax-m3-1-flash) | $0.15<br>$0.015 (cached) | $0.60 |
+| ![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a193e3bb88e5b26c2807f2_minimax.svg)<br>MiniMax M3.1 Flash<br>![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6aee06b688fd83657ad029fe_us.svg)<br>US geo-pinned | $0.1875<br>$0.01875 (cached) | $0.75 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a18317271d489552805214_Deepseek.svg)\<br>\<br>DeepSeek V4.1 Flash 1017](https://www.together.ai/models/deepseek-v4-1-flash-1017) | $0.30<br>$0.006 (cached) | $1.20 |
+| ![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a18317271d489552805214_Deepseek.svg)<br>DeepSeek V4.1 Flash 1017<br>![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6aee06b688fd83657ad029fe_us.svg)<br>US geo-pinned | $0.375<br>$0.0075 (cached) | $1.50 |
+| ![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a18317271d489552805214_Deepseek.svg)<br>DeepSeek V4.1 Flash 1017<br>![](https://www.together.ai/pricing)<br>Fast | $0.60<br>$0.012 (cached) | $2.40 |
+| [![Blue geometric shape formed by three rounded arrows forming a triangle in white background.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6a7c7eea1036d0694adcc155_1.png)\<br>\<br>Qwen4 Max](https://www.together.ai/models/qwen4-max) | $1.50<br>$0.075 (cached) | $4.50 |
+| [![Abstract circular design with interlocking shapes in dark blue, light blue, and white, resembling a stylized yin-yang symbol.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6aff7fb4d245a3c93b56f0c3_Tencent_logo_smooth.svg)\<br>\<br>Tencent Hy4](https://www.together.ai/models/tencent-hy4) | $0.83<br>$0.042 (cached) | $2.50 |
+| [![Six white squares arranged in a stepped pattern ascending from bottom left to top right.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6ad0ef07ca5051f947c5b1ac_StepFun_Logo_%E5%8D%95%E7%8B%AC%E5%9B%BE%E5%BD%A2_%E9%BB%91.svg)\<br>\<br>Step 5](https://www.together.ai/models/step-5) | $1.00<br>$0.10 (cached) | $2.70 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69b181584866b47e437165a8_ZAI-stroke.svg)\<br>\<br>GLM-5.3-Flash](https://www.together.ai/models/glm-5-3-flash) | $0.15<br>$0.03 (cached) | $0.50 |
+| ![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69b181584866b47e437165a8_ZAI-stroke.svg)<br>GLM-5.3-Flash<br>![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6aee06b688fd83657ad029fe_us.svg)<br>US geo-pinned | $0.1875<br>$0.0375 (cached) | $0.625 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69b082ff05386260ab8c441f_nvidia-logo-vert-rgb-blk-no-reg-for-screen.svg)\<br>\<br>NVIDIA Nemotron 3.5 Super VL](https://www.together.ai/models/nemotron-3-5-super-vl) | $0.15<br>$0.02 (cached) | $0.50 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6ad2729414a993d5b17d256f_shape_transparent.png)\<br>\<br>Elorian Glimpse 1.0](https://www.together.ai/models/elorian-glimpse) | $0.60<br>$0.06 (cached) | $3.00 |
+| [![Blue geometric shape formed by three rounded arrows forming a triangle in white background.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6a7c7eea1036d0694adcc155_1.png)\<br>\<br>Qwen3.7-Plus](https://www.together.ai/models/qwen37-plus) | $0.32 | $1.28 |
+| [![PrismML logo with a stylized prism and text.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6a56e9539f7f442e0b29b213_Untitled.png)\<br>\<br>Ternary Bonsai 27B](https://www.together.ai/models/prism-ml-ternary-bonsai-27b) | Free | Free |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a17ed22ed7519e3d3e806e_MoonshotAI.svg)\<br>\<br>Kimi K3](https://www.together.ai/models/kimi-k3) | $3.00<br>$0.30 (cached) | $15.00 |
+| ![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a17ed22ed7519e3d3e806e_MoonshotAI.svg)<br>Kimi K3<br>![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6aee06b688fd83657ad029fe_us.svg)<br>US geo-pinned | $3.75<br>$0.375 (cached) | $18.75 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a0be16275a25be8ee4ec65_Meta.svg)\<br>\<br>Muse Glimmer 30B](https://www.together.ai/models/muse-glimmer) | $0.35<br>$0.04 (cached) | $1.50 |
+| [![Blue geometric shape formed by three rounded arrows forming a triangle in white background.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6a7c7eea1036d0694adcc155_1.png)\<br>\<br>Qwen3.5 9B](https://www.together.ai/models/qwen3-5-9b) | $0.17 | $0.25 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a18317271d489552805214_Deepseek.svg)\<br>\<br>DeepSeek V4.1 Flash](https://www.together.ai/models/deepseek-v4-1-flash) | $0.30<br>$0.006 (cached) | $1.20 |
+| ![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a18317271d489552805214_Deepseek.svg)<br>DeepSeek V4.1 Flash<br>![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6aee06b688fd83657ad029fe_us.svg)<br>US geo-pinned | $0.375<br>$0.0075 (cached) | $1.50 |
+| [![Blue geometric shape formed by three rounded arrows forming a triangle in white background.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6a7c7eea1036d0694adcc155_1.png)\<br>\<br>Qwen3.6-Plus](https://www.together.ai/models/qwen36-plus) | $0.50 | $3.00 |
+
+Displayed prices refer to the lowest resolution/duration settings. Actual prices might vary.
+
+| Model | Price per mp | Price per iMAGE | Default steps |
+| --- | --- | --- | --- |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a17eedfffbb7e702999ae0_openAI.svg)\<br>\<br>GPT Image 2](https://www.together.ai/models/gpt-image-2) | - | $0.053+ ( [varies](https://docs.together.ai/docs/serverless/overview#how-image-models-bill)) | - |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a0bdf70f884bedc0db3bad_Google.svg)\<br>\<br>Gemini 3.1 Flash Image (Nano Banana 2)](https://www.together.ai/models/gemini-31-flash-image) | - | $0.04657at 512×512 ( [varies](https://docs.together.ai/docs/serverless/overview#how-image-models-bill)) | - |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a0bdf70f884bedc0db3bad_Google.svg)\<br>\<br>Nano Banana Pro (Gemini 3 Pro Image)](https://www.together.ai/models/nano-banana-pro) | - | $0.134at 1K or 2K ( [varies](https://docs.together.ai/docs/serverless/overview#how-image-models-bill)) | - |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a0b4f6bdeba330504e4846_Black%20Forest%20Labs.svg)\<br>\<br>FLUX.2 \[pro\]](https://www.together.ai/models/flux-2-pro) | - | $0.03+ ( [varies](https://docs.together.ai/docs/serverless/overview#how-image-models-bill)) | - |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a18c88355b7a5a74c63a57_bytedance.svg)\<br>\<br>Seedream 5.0 Lite](https://www.together.ai/models/seedream-50-lite) | - | $0.035+ ( [varies](https://docs.together.ai/docs/serverless/overview#how-image-models-bill)) | - |
+| [![Blue geometric shape formed by three rounded arrows forming a triangle in white background.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6a7c7eea1036d0694adcc155_1.png)\<br>\<br>Qwen Image 2.0 Pro](https://www.together.ai/models/qwen-image-20-pro) | - | $0.075+ ( [varies](https://docs.together.ai/docs/serverless/overview#how-image-models-bill)) | - |
+| [![Blue geometric shape formed by three rounded arrows forming a triangle in white background.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6a7c7eea1036d0694adcc155_1.png)\<br>\<br>Qwen Image 2.0](https://www.together.ai/models/qwen-image-20) | - | $0.035+ ( [varies](https://docs.together.ai/docs/serverless/overview#how-image-models-bill)) | - |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a1891659331bb345c4b250_Ideogram.svg)\<br>\<br>Ideogram 4.0](https://www.together.ai/models/ideogram-40) | - | $0.06+ ( [varies](https://docs.together.ai/docs/serverless/overview#how-image-models-bill)) | - |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a0bdf70f884bedc0db3bad_Google.svg)\<br>\<br>Gemini 3.1 Flash-Lite Image (Nano Banana 2 Lite)](https://www.together.ai/models/gemini-31-flash-lite-image) | - | $0.069+ ( [varies](https://docs.together.ai/docs/serverless/overview#how-image-models-bill)) | 0 |
+| [![Cartoon-style purple grape with a smiling face, large eyes, a green leaf, and a short stem.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6af1463ea5e7765e6ef1e9d4_grape-small-transparent.png)\<br>\<br>P-Image-Ideogram](https://www.together.ai/models/p-image-ideogram) | - | $0.00225+ ( [varies](https://docs.together.ai/docs/serverless/overview#how-image-models-bill)) | 0 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a18a94b90bd1de2eef7611_alibaba.svg)\<br>\<br>Wan 2.6 Image](https://www.together.ai/models/wan-2-6-image) | - | $0.03+ ( [varies](https://docs.together.ai/docs/serverless/overview#how-image-models-bill)) | - |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a0b4f6bdeba330504e4846_Black%20Forest%20Labs.svg)\<br>\<br>FLUX.2 \[dev\]](https://www.together.ai/models/flux-2-dev) | - | $0.0154+ ( [varies](https://docs.together.ai/docs/serverless/overview#how-image-models-bill)) | - |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a0b4f6bdeba330504e4846_Black%20Forest%20Labs.svg)\<br>\<br>FLUX.2 \[flex\]](https://www.together.ai/models/flux-2-flex) | - | $0.03+ ( [varies](https://docs.together.ai/docs/serverless/overview#how-image-models-bill)) | - |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a0b4f6bdeba330504e4846_Black%20Forest%20Labs.svg)\<br>\<br>FLUX.2 \[max\]](https://www.together.ai/models/flux-2-max) | $0.070 | - | 50 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a0b4f6bdeba330504e4846_Black%20Forest%20Labs.svg)\<br>\<br>FLUX.1 Kontext \[pro\]](https://www.together.ai/models/flux-1-kontext-pro) | $0.04 | - | 28 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a0b4f6bdeba330504e4846_Black%20Forest%20Labs.svg)\<br>\<br>FLUX1.1 \[pro\]](https://www.together.ai/models/flux1-1-pro) | $0.04 | - | - |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69654e88dce9154b5f12145b_rundiffusion.svg)\<br>\<br>Juggernaut Pro Flux](https://www.together.ai/models/juggernaut-pro-flux) | - | $0.0049+ ( [varies](https://docs.together.ai/docs/serverless/overview#how-image-models-bill)) | - |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a17eedfffbb7e702999ae0_openAI.svg)\<br>\<br>GPT Image 1.5](https://www.together.ai/models/gpt-image-1-5) | - | $0.034+ ( [varies](https://docs.together.ai/docs/serverless/overview#how-image-models-bill)) | - |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a0b4f6bdeba330504e4846_Black%20Forest%20Labs.svg)\<br>\<br>FLUX.1 Kontext \[max\]](https://www.together.ai/models/flux-1-kontext-max) | $0.08 | - | 28 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a17f2b28af25c3987807ed_Stability.svg)\<br>\<br>SD XL](https://www.together.ai/models/sd-xl) | - | $0.0019+ ( [varies](https://docs.together.ai/docs/serverless/overview#how-image-models-bill)) | - |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a1891659331bb345c4b250_Ideogram.svg)\<br>\<br>Ideogram 3.0](https://www.together.ai/models/ideogram-3-0) | - | $0.06+ ( [varies](https://docs.together.ai/docs/serverless/overview#how-image-models-bill)) | - |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69654e88dce9154b5f12145b_rundiffusion.svg)\<br>\<br>Juggernaut Lightning Flux](https://www.together.ai/models/juggernaut-lightning-flux) | - | $0.0017+ ( [varies](https://docs.together.ai/docs/serverless/overview#how-image-models-bill)) | - |
+| [![Blue geometric shape formed by three rounded arrows forming a triangle in white background.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6a7c7eea1036d0694adcc155_1.png)\<br>\<br>Qwen Image](https://www.together.ai/models/qwen-image) | - | $0.0058+ ( [varies](https://docs.together.ai/docs/serverless/overview#how-image-models-bill)) | - |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a18c88355b7a5a74c63a57_bytedance.svg)\<br>\<br>ByteDance Seedream 4.0](https://www.together.ai/models/bytedance-seedream-4-0) | - | $0.03+ ( [varies](https://docs.together.ai/docs/serverless/overview#how-image-models-bill)) | - |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a0bdf70f884bedc0db3bad_Google.svg)\<br>\<br>Gemini Flash Image 2.5 (Nano Banana)](https://www.together.ai/models/gemini-flash-image-2-5) | - | $0.039+ ( [varies](https://docs.together.ai/docs/serverless/overview#how-image-models-bill)) | - |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a18c88355b7a5a74c63a57_bytedance.svg)\<br>\<br>ByteDance Seedream 3.0](https://www.together.ai/models/bytedance-seedream-3-0) | - | $0.018+ ( [varies](https://docs.together.ai/docs/serverless/overview#how-image-models-bill)) | - |
+
+_Prices include default steps shown above. Additional costs apply only when exceeding default steps._ [_See full pricing details →_](https://docs.together.ai/docs/serverless-models#image-models)
+
+Price per 1M Characters
+
+| Model | Price |
+| --- | --- |
+| [![Blue geometric shape formed by three rounded arrows forming a triangle in white background.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6a7c7eea1036d0694adcc155_1.png)\<br>\<br>Qwen3 TTS 12Hz 1.7B](https://www.together.ai/models/qwen3-tts-12hz-1-7b) | $20.00 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a0b4ff4090609848cf1ca9_Cartesia.svg)\<br>\<br>Cartesia Sonic-3](https://www.together.ai/models/cartesia-sonic-3) | $65.00 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a1888bb806f939de4f62c3_hexgrad.svg)\<br>\<br>Kokoro-82M TTS](https://www.together.ai/models/kokoro-82m) | $4.00 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a0b4ff4090609848cf1ca9_Cartesia.svg)\<br>\<br>Cartesia Sonic-2](https://www.together.ai/models/cartesia-sonic) | $65.00 |
+
+Price per video
+
+| Model | Price |
+| --- | --- |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a18c88355b7a5a74c63a57_bytedance.svg)\<br>\<br>ByteDance Seedance 2.5](https://www.together.ai/models/seedance-2-5) | $0.115 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a193e3bb88e5b26c2807f2_minimax.svg)\<br>\<br>MiniMax H3](https://www.together.ai/models/minimax-h3) | $0.1391 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a18c88355b7a5a74c63a57_bytedance.svg)\<br>\<br>ByteDance Seedance 2.0](https://www.together.ai/models/seedance-2-0) | $0.16 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a0b4f6bdeba330504e4846_Black%20Forest%20Labs.svg)\<br>\<br>FLUX 3](https://www.together.ai/models/flux-3) | $0.17 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a18a94b90bd1de2eef7611_alibaba.svg)\<br>\<br>HappyHorse 1.0 T2V](https://www.together.ai/models/happyhorse-1-0-t2v) | $0.24 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a18a94b90bd1de2eef7611_alibaba.svg)\<br>\<br>HappyHorse 1.0 I2V](https://www.together.ai/models/happyhorse-1-0-i2v) | $0.24 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a18a94b90bd1de2eef7611_alibaba.svg)\<br>\<br>HappyHorse 1.0 R2V](https://www.together.ai/models/happyhorse-1-0-r2v) | $0.24 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a18a94b90bd1de2eef7611_alibaba.svg)\<br>\<br>HappyHorse 1.1 T2V](https://www.together.ai/models/happyhorse-1-1-t2v) | $0.14 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a18a94b90bd1de2eef7611_alibaba.svg)\<br>\<br>HappyHorse 1.1 I2V](https://www.together.ai/models/happyhorse-1-1-i2v) | $0.14 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a18a94b90bd1de2eef7611_alibaba.svg)\<br>\<br>HappyHorse 1.1 R2V](https://www.together.ai/models/happyhorse-1-1-r2v) | $0.14 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a0bdf70f884bedc0db3bad_Google.svg)\<br>\<br>Google Veo 3.1](https://www.together.ai/models/google-veo-3-1) | $0.08 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a0bdf70f884bedc0db3bad_Google.svg)\<br>\<br>Google Veo 3.1 Lite](https://www.together.ai/models/google-veo-3-1-lite) | $0.05 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a18be0cca32dd2b39c4907_pixverse.svg)\<br>\<br>PixVerse v5.6](https://www.together.ai/models/pixverse-v5-6) | $0.1326 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a18be0cca32dd2b39c4907_pixverse.svg)\<br>\<br>PixVerse v6](https://www.together.ai/models/pixverse-v6) | $0.09 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a18af6b69e86b1ccb1d331_vidu.svg)\<br>\<br>Vidu Q3](https://www.together.ai/models/vidu-q3) | $0.0975 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a18af6b69e86b1ccb1d331_vidu.svg)\<br>\<br>Vidu Q3 Turbo](https://www.together.ai/models/vidu-q3-turbo) | $0.195 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a18a94b90bd1de2eef7611_alibaba.svg)\<br>\<br>Wan 2.7 Reference-to-Video](https://www.together.ai/models/wan-27-r2v) | $0.10 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a18a94b90bd1de2eef7611_alibaba.svg)\<br>\<br>Wan 2.7 Image-to-Video](https://www.together.ai/models/wan-27-i2v) | $0.10 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a18a94b90bd1de2eef7611_alibaba.svg)\<br>\<br>Wan 2.7 Text-to-Video](https://www.together.ai/models/wan-27) | $0.10 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a18be0cca32dd2b39c4907_pixverse.svg)\<br>\<br>PixVerse v5](https://www.together.ai/models/pixverse-v5) | $0.30 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a18c88355b7a5a74c63a57_bytedance.svg)\<br>\<br>ByteDance Seedance 1.0 Lite](https://www.together.ai/models/bytedance-seedance-1-0-lite) | $0.143 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a18c88355b7a5a74c63a57_bytedance.svg)\<br>\<br>ByteDance Seedance 1.0 Pro](https://www.together.ai/models/bytedance-seedance-1-0-pro) | $0.57 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a193e3bb88e5b26c2807f2_minimax.svg)\<br>\<br>MiniMax Hailuo 02](https://www.together.ai/models/minimax-hailuo-02) | $0.49 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a193e3bb88e5b26c2807f2_minimax.svg)\<br>\<br>MiniMax 01 Director](https://www.together.ai/models/minimax-01-director) | $0.28 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a18af6b69e86b1ccb1d331_vidu.svg)\<br>\<br>Vidu Q1](https://www.together.ai/models/vidu-q1) | $0.22 |
+
+Displayed prices refer to the lowest resolution/duration settings. Actual prices might vary.
+
+Price per audio minute
+
+Batch API price
+
+| Model | Price |
+| --- | --- |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69b082ff05386260ab8c441f_nvidia-logo-vert-rgb-blk-no-reg-for-screen.svg)\<br>\<br>NVIDIA Parakeet TDT 0.6B v3](https://www.together.ai/models/parakeet-tdt-0-6b-v3) | $0.0015 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69b082ff05386260ab8c441f_nvidia-logo-vert-rgb-blk-no-reg-for-screen.svg)\<br>\<br>NVIDIA Parakeet TDT 0.6B V3 Realtime](https://www.together.ai/models/parakeet-tdt-0-6b-v3-realtime) | $0.0035 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69b082ff05386260ab8c441f_nvidia-logo-vert-rgb-blk-no-reg-for-screen.svg)\<br>\<br>NVIDIA Nemotron 3.5 ASR](https://www.together.ai/models/nvidia-nemotron-35-asr) | $0.0015 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69b082ff05386260ab8c441f_nvidia-logo-vert-rgb-blk-no-reg-for-screen.svg)\<br>\<br>NVIDIA Nemotron 3 ASR Streaming 0.6B](https://www.together.ai/models/nemotron-3-asr-streaming-0-6b) | $0.0015 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a17eedfffbb7e702999ae0_openAI.svg)\<br>\<br>Whisper Large v3](https://www.together.ai/models/openai-whisper-large-v3) | $0.0015 |
+| [![](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69a17eedfffbb7e702999ae0_openAI.svg)\<br>\<br>Whisper Large v3 (Streaming)](https://www.together.ai/models/whisper-large-v3-streaming) | $0.0035 |
+
+Price per 1M tokens
+
+| Model | Price |
+| --- | --- |
+
+Price per 1M tokens
+
+| Model | Price |
+| --- | --- |
+
+Price per 1M tokens
+
+| Model | Price |
+| --- | --- |
+
+No matching models
+
+No matching models
+
+No matching models
+
+## Provisioned Throughput
+
+Reserve dedicated capacity in throughput units (PTUs). Each PTU represents fixed capacity. The tokens-per-minute it delivers depends on the model and the token type.
+
+Estimate your PTUs & cost
+
+| Compute costs | Input<br>TPM/PTU | Cached<br>TPM/PTU | Output<br>TPM/PTU | Price<br>PTU/MIN |
+| --- | --- | --- | --- | --- |
+| MiniMax M3 | 166,667 | 833,333 | 41,667 | $0.05 |
+| Kimi K3 | 16,667 | 166,667 | 3,333 | $0.05 |
+| GLM-5.2 | 35,714 | 192,308 | 11,364 | $0.05 |
+
+Savings compare Together PTU cost against the selected commercial model's published list price ($/1M tokens) on the same traffic profile. Estimates assume continuous 24/7 provisioning (~43,800 min/mo).
+
+## Dedicated Inference
+
+Deploy models on custom hardware with guaranteed performance and full control.
+
+Single-tenant GPU instances with:
+
+- Guaranteed performance (no sharing)
+
+- Support for custom models
+
+- Autoscaling & traffic spike handling
+
+
+| Hardware<br>All prices per gpu per hour | On-demand<br>Pay as you go | Reserved |
+| --- | --- | --- |
+| NVIDIA HGX H100 | $5.49 | [Contact sales](https://www.together.ai/monthly-reserved) |
+| NVIDIA HGX H200 | $5.99 |
+| NVIDIA HGX B200 | $9.29 |
+| NVIDIA HGX B300 | $11.49 |
+| NVIDIA GB200 NVL72 | [Contact us](https://www.together.ai/monthly-reserved) |
+| NVIDIA GB300 NVL72 | $15.79 |
+
+## GPU Clusters
+
+Limited offer
+
+### Save 5% on H100 reservations
+
+Reserve for 31–90 days at $3.28 per GPU-hour (normally $3.45) for clusters starting by December 19.\*
+
+[Reserve now](https://api.together.ai/clusters/create)
+
+On-demand hourly rates and reserved capacity
+
+All prices are per GPU per hour.
+
+| Hardware | Preemptible | ON-Demand | Reserved |
+| --- | --- | --- | --- |
+| Pay as you go | Pay as you go | 3-30 days | 31-90 days | 91+ days |
+| --- | --- | --- | --- | --- |
+| NVIDIAHGX H100 | $2.00<br>Available | $3.99<br>Available | $3.69<br>Available | $3.45 | [Request Capacity](https://www.together.ai/gpu-cluster-request) |
+| NVIDIAHGX H200 | $3.00<br>Sold Out | $5.99<br>Sold Out | $4.99<br>Sold Out | $4.15 |
+| NVIDIAHGX B200 | $4.65<br>Available | $9.29<br>Available | $8.69<br>Available | $7.99 |
+| NVIDIAHGX B300 | $5.75<br>Sold Out | $11.49<br>Sold Out | $10.59<br>Sold Out | $9.89 |
+| NVIDIAGB200 NVL72 | —<br>[Request Capacity](https://www.together.ai/gpu-cluster-request) | —<br>[Request Capacity](https://www.together.ai/gpu-cluster-request) | — | — |
+| NVIDIAGB300 NVL72 | —<br>[Request Capacity](https://www.together.ai/gpu-cluster-request) | —<br>[Request Capacity](https://www.together.ai/gpu-cluster-request) | — | — |
+
+Capacity is checked live and refreshes every minute.
+
+\*Promotion valid for new 31–90 day H100 reservations starting 12/10–12/19/2026 (PT). The promo rate applies for the full reservation and cannot be combined with custom or contract pricing.
+
+## Need more GPU capacity?
+
+Reserve a dedicated cluster for 3–90 days, or talk to our team about GB200 and GB300 NVL72, larger clusters and longer terms.
+
+[Contact Us](https://www.together.ai/gpu-cluster-request) [Sign In](https://api.together.ai/)
+
+![](https://cdn.prod.website-files.com/69654e88dce9154b5f1206dd/699f0ae30eb05b160d339a4f_67aa248c0d77524fe72dba099868f62e_research-areas-background.avif)
+
+## Sandbox
+
+Code Sandbox
+
+Customize a deployment of VM sandboxes for large development environments.
+
+| Compute costs | Price/Hour |
+| --- | --- |
+| Per vCPU | $0.0446 |
+| Per GiB RAM | $0.0149 |
+
+Code Interpreter
+
+Execute LLM-generated code securely using our API.
+
+| Duration | Price/Session |
+| --- | --- |
+| Session (60 minutes) | $0.03 |
+
+## Storage
+
+High-bandwidth, parallel filesystem colocated with your compute.
+
+| Compute costs | Price | Unit |
+| --- | --- | --- |
+| Shared Filesystem | $0.16 | GiB/month |
+
+## Post-Training
+
+On-demand training infrastructure, billed per minute for each active model resource.
+
+| Hardware<br>All prices per gpu per hour | Price per GPU |
+| --- | --- |
+| NVIDIA HGX B200 | $11.00 |
+
+## Fine-Tuning
+
+Train open-source models for real production use.
+
+- [LoRA fine-tuning](https://www.together.ai/pricing#)
+- [Full fine-tuning](https://www.together.ai/pricing#)
+
+Per 1M tokens
+
+| Model | Supervised Fine-Tuning | Direct Preference Optimization | Minimum charge |
+| --- | --- | --- | --- |
+| Qwen3.5 122B A10B | $4.20 | $10.50 | $10.00 |
+| Qwen3.5 27B | $1.05 | $2.62 | $4.00 |
+| Qwen3.5 35B A3B | $1.05 | $2.62 | $4.00 |
+| Qwen3.5 397B A17B | $5.60 | $14.00 | $22.00 |
+| Qwen3.5 4B | $0.34 | $0.84 | $4.00 |
+| Qwen3.5 9B | $0.34 | $0.84 | $4.00 |
+| Qwen3.6 27B | $1.05 | $2.62 | $4.00 |
+| Qwen3.6 35B A3B | $1.05 | $2.62 | $4.00 |
+| Qwen3.8 27B | $1.05 | $2.62 | $4.00 |
+| DeepSeek-V3.1 | $7.00 | $17.50 | $20.00 |
+| DeepSeek V4 Flash | $6.00 | $15.00 | $12.00 |
+| DeepSeek V4 Flash 0731 | $6.00 | $15.00 | $12.00 |
+| Gemma 4 26B A4B | $1.05 | $2.62 | $4.00 |
+| Gemma 4 31B | $1.05 | $2.62 | $4.00 |
+| Gemma 4 31B VLM | $1.05 | $2.62 | $4.00 |
+| Llama 3.3 70B | $2.03 | $5.08 | $4.00 |
+| Llama 4 Maverick | $5.60 | $14.00 | $16.00 |
+| Llama 4 Maverick VLM | $5.60 | $14.00 | $16.00 |
+| Llama 4 Scout | $2.10 | $5.25 | $6.00 |
+| Llama 4 Scout VLM | $2.10 | $5.25 | $6.00 |
+| Llama 3.1 8B | $0.34 | $0.84 | $4.00 |
+| Mixtral 8x7B Instruct v0.1 | $1.05 | $2.62 | $4.00 |
+| Kimi K2.6 | $15.00 | $37.50 | $60.00 |
+| Kimi K2.7 Code | $15.00 | $37.50 | $60.00 |
+| gpt-oss-120B | $2.50 | $6.25 | $6.00 |
+| gpt-oss-20B | $0.40 | $1.00 | $4.00 |
+| GLM-5.1 | $40.00 | $100.00 | $60.00 |
+| GLM-5.2 | $40.00 | $100.00 | $60.00 |
+| GLM-5.3 | $40.00 | $100.00 | $60.00 |
+| Nemotron 3.5 Super VL 120B A12B | $4.00 | $10.00 | $10.00 |
+| Nemotron 3.5 Lightning 30B A3B | $1.05 | $2.62 | $4.00 |
+
+Price is based on the sum of tokens processed in the fine-tuning training dataset (training dataset size × number of epochs) plus any tokens in the optional evaluation dataset (validation dataset size × number of evaluations). Each job is subject to the minimum charge shown for its model.
+
+| Model | Supervised Fine-Tuning | Direct Preference Optimization | Minimum charge |
+| --- | --- | --- | --- |
+| Qwen3.5 27B | $1.16 | $2.88 | $4.00 |
+| Qwen3.5 4B | $0.38 | $0.94 | $4.00 |
+| Qwen3.5 9B | $0.38 | $0.94 | $4.00 |
+| Qwen3.6 27B | $1.16 | $2.88 | $4.00 |
+| Qwen3.8 27B | $1.16 | $2.88 | $4.00 |
+| Gemma 4 31B | $1.16 | $2.88 | $4.00 |
+| Gemma 4 31B VLM | $1.16 | $2.88 | $4.00 |
+| Llama 3.3 70B | $2.24 | $5.60 | $4.00 |
+| Llama 3.1 8B | $0.38 | $0.94 | $4.00 |
+| Mixtral 8x7B Instruct v0.1 | $1.16 | $2.88 | $4.00 |
+
+Price is based on the sum of tokens processed in the fine-tuning training dataset (training dataset size × number of epochs) plus any tokens in the optional evaluation dataset (validation dataset size × number of evaluations). Each job is subject to the minimum charge shown for its model.
+
+## Trusted by
+
+![The Washington Post](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69654e88dce9154b5f121371_wp_black.svg)
+
+![Cognition](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69654e88dce9154b5f1213ae_cognition_black.svg)
+
+![Cursor](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69654e88dce9154b5f121452_cursor_black.svg)
+
+![Black and white line drawing of a cute llama or alpaca face with two upright ears, round eyes, and an oval snout with a small nose and mouth.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6ae2217a681fcfec737bd84c_6ae221499191b1e03b42dd94_ollama_black.svg)
+
+![Decagon](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69654e88dce9154b5f121454_decagon_black.svg)
+
+![Zoom](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69654e88dce9154b5f121373_zoom_black.svg)
+
+![Black and white logo featuring a dog holding a chart with an upward trend next to the bold text 'DATADOG'.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6ad2244bffd5445706a06736_6ad22415c250f39d1980af5d_datadog_black.svg)
+
+![Black stylized squiggle symbol followed by the word 'Higgsfield' in bold black letters.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6ab6aaf8d60c87a58d51249e_higgsfield.svg)
+
+![Greptile company logo featuring a stylized geometric 'G' symbol to the left of the word 'greptile' in lowercase black letters.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6ab6ac1f0f6c9b1e79791fe9_greptile.svg)
+
+![Black text spelling the word 'wonderful' in a clean, modern sans-serif font.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6ab6ab39a9e81f86c80fe0c1_wonderful.svg)
+
+![The word 'adaption' in bold black lowercase letters.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6ab6ab519c801faf1c02936a_adaption_labs.svg)
+
+![ElevenLabs](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69654e88dce9154b5f121399_elevenlabs_black.svg)
+
+![Logo of Y Combinator with a white letter Y inside a black square followed by the word 'Combinator' in black text.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6ae2217b681fcfec737bd861_6ae2214ae4aed4c9836d568a_y-combinator_black.svg)
+
+![SK Telecom](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69654e88dce9154b5f1213a8_sk-telekom_black.svg)
+
+![Mozilla](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69654e88dce9154b5f1213a9_mozilla_black.svg)
+
+![Nous Research](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6b16ba98f58256c6d9a8ed46_69654e88dce9154b5f1213af_nous_black.png)
+
+![Salesforce](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69654e88dce9154b5f1213b6_salesforce_black.svg)
+
+![Google DeepMind](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69654e88dce9154b5f121393_deepmind_black.svg)
+
+![Quora](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69654e88dce9154b5f121381_quora_black.svg)
+
+![The Washington Post](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69654e88dce9154b5f121371_wp_black.svg)
+
+![Cognition](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69654e88dce9154b5f1213ae_cognition_black.svg)
+
+![Cursor](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69654e88dce9154b5f121452_cursor_black.svg)
+
+![Black and white line drawing of a cute llama or alpaca face with two upright ears, round eyes, and an oval snout with a small nose and mouth.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6ae2217a681fcfec737bd84c_6ae221499191b1e03b42dd94_ollama_black.svg)
+
+![Decagon](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69654e88dce9154b5f121454_decagon_black.svg)
+
+![Zoom](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69654e88dce9154b5f121373_zoom_black.svg)
+
+![Black and white logo featuring a dog holding a chart with an upward trend next to the bold text 'DATADOG'.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6ad2244bffd5445706a06736_6ad22415c250f39d1980af5d_datadog_black.svg)
+
+![Black stylized squiggle symbol followed by the word 'Higgsfield' in bold black letters.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6ab6aaf8d60c87a58d51249e_higgsfield.svg)
+
+![Greptile company logo featuring a stylized geometric 'G' symbol to the left of the word 'greptile' in lowercase black letters.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6ab6ac1f0f6c9b1e79791fe9_greptile.svg)
+
+![Black text spelling the word 'wonderful' in a clean, modern sans-serif font.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6ab6ab39a9e81f86c80fe0c1_wonderful.svg)
+
+![The word 'adaption' in bold black lowercase letters.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6ab6ab519c801faf1c02936a_adaption_labs.svg)
+
+![ElevenLabs](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69654e88dce9154b5f121399_elevenlabs_black.svg)
+
+![Logo of Y Combinator with a white letter Y inside a black square followed by the word 'Combinator' in black text.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6ae2217b681fcfec737bd861_6ae2214ae4aed4c9836d568a_y-combinator_black.svg)
+
+![SK Telecom](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69654e88dce9154b5f1213a8_sk-telekom_black.svg)
+
+![Mozilla](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69654e88dce9154b5f1213a9_mozilla_black.svg)
+
+![Nous Research](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6b16ba98f58256c6d9a8ed46_69654e88dce9154b5f1213af_nous_black.png)
+
+![Salesforce](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69654e88dce9154b5f1213b6_salesforce_black.svg)
+
+![Google DeepMind](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69654e88dce9154b5f121393_deepmind_black.svg)
+
+![Quora](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69654e88dce9154b5f121381_quora_black.svg)
+
+![The Washington Post](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69654e88dce9154b5f121371_wp_black.svg)
+
+![Cognition](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69654e88dce9154b5f1213ae_cognition_black.svg)
+
+![Cursor](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69654e88dce9154b5f121452_cursor_black.svg)
+
+![Black and white line drawing of a cute llama or alpaca face with two upright ears, round eyes, and an oval snout with a small nose and mouth.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6ae2217a681fcfec737bd84c_6ae221499191b1e03b42dd94_ollama_black.svg)
+
+![Decagon](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69654e88dce9154b5f121454_decagon_black.svg)
+
+![Zoom](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69654e88dce9154b5f121373_zoom_black.svg)
+
+![Black and white logo featuring a dog holding a chart with an upward trend next to the bold text 'DATADOG'.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6ad2244bffd5445706a06736_6ad22415c250f39d1980af5d_datadog_black.svg)
+
+![Black stylized squiggle symbol followed by the word 'Higgsfield' in bold black letters.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6ab6aaf8d60c87a58d51249e_higgsfield.svg)
+
+![Greptile company logo featuring a stylized geometric 'G' symbol to the left of the word 'greptile' in lowercase black letters.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6ab6ac1f0f6c9b1e79791fe9_greptile.svg)
+
+![Black text spelling the word 'wonderful' in a clean, modern sans-serif font.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6ab6ab39a9e81f86c80fe0c1_wonderful.svg)
+
+![The word 'adaption' in bold black lowercase letters.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6ab6ab519c801faf1c02936a_adaption_labs.svg)
+
+![ElevenLabs](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69654e88dce9154b5f121399_elevenlabs_black.svg)
+
+![Logo of Y Combinator with a white letter Y inside a black square followed by the word 'Combinator' in black text.](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6ae2217b681fcfec737bd861_6ae2214ae4aed4c9836d568a_y-combinator_black.svg)
+
+![SK Telecom](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69654e88dce9154b5f1213a8_sk-telekom_black.svg)
+
+![Mozilla](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69654e88dce9154b5f1213a9_mozilla_black.svg)
+
+![Nous Research](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6b16ba98f58256c6d9a8ed46_69654e88dce9154b5f1213af_nous_black.png)
+
+![Salesforce](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69654e88dce9154b5f1213b6_salesforce_black.svg)
+
+![Google DeepMind](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69654e88dce9154b5f121393_deepmind_black.svg)
+
+![Quora](https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/69654e88dce9154b5f121381_quora_black.svg)

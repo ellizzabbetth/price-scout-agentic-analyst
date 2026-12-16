@@ -1,0 +1,378 @@
+[The right model for every task. Try Nexus](https://nexus.fireworks.ai/signup)
+
+Pricing
+
+# Pricing that scales   from idea to enterprise.
+
+Start on pay-per-token, reserve throughput as you scale, or run Fireworks inside your own cloud. Explore Platform for systems and apps or Nexus for code and co-work.
+
+[Get started](https://app.fireworks.ai/signup?utm_content=pricing-page) [Talk to an expert](https://fireworks.ai/contact)
+
+## Deploy on your terms.
+
+Start on shared serverless capacity, guarantee it as traffic grows, or run Fireworks inside your cloud.
+
+### Serverless
+
+**Pay per token · From $0.05 / 1M input tokens**
+
+Call any serverless model in seconds. No commitment. Usage draws down prepaid credits.
+
+**Best for:** Launching fast and spiky traffic
+
+- Standard, Priority, Fast, Spot and Flex modes
+- Cached input billed at half price or less, with no write fee
+- Monthly spend limits and Auto Reload
+
+**Commitment:** No
+
+[Get started](https://app.fireworks.ai/signup?utm_content=pricing-page)
+
+### Reserved Throughput
+
+**Reserve dollars per minute · Serverless rates, reserved by the minute**
+
+Guaranteed throughput on serverless and on-demand models, backed by an SLA.
+
+**Best for:** Steady production traffic
+
+- Throughput SLA and 99.9% uptime terms
+- Adds to your adaptive rate limits
+- Usage above your reservation can bill at standard Serverless rates, never a penalty rate
+
+**Commitment:** Yes
+
+[Talk to us](https://fireworks.ai/contact)
+
+### Fireworks Sovereign
+
+**Contract · Talk to us**
+
+_Private preview for Enterprise_
+
+Fireworks-managed inference on GPUs in your cloud account or data center.
+
+**Best for:** Data residency and existing GPU capacity
+
+- Inference and response handling stay inside your boundary
+- Achieve over 2x tokens per GPU dollar with our engine
+- Optional overflow to Fireworks-managed capacity
+
+**Commitment:** Yes
+
+[Talk to us](https://fireworks.ai/contact)
+
+## Pick a model. Pick a mode.
+
+Every serverless request bills on input, cached input and output tokens. Switch modes per request, on the same endpoint.
+
+### Standard
+
+The default for most traffic.
+
+### Priority
+
+Prioritize your traffic during peak load times.
+
+### Fast
+
+100+ tokens per second for interactive apps.
+
+### Ultra-fast
+
+**New:** 3-6x the output token speed of Standard, up to 8x on coding. Generally available on DeepSeek V4.1 Flash 1017, with Kimi K3.1 Pro in public preview.
+
+### Spot
+
+You give up availability, not speed. Spare capacity at 50% off Standard. Under heavy load your requests can return 429s, so use it for evals and data generation that can retry. Available on GLM 5.3, GLM 5.3 Flash, Kimi K3, Kimi K3.1 Pro, DeepSeek V4.1 Flash, DeepSeek V4.1 Flash 1017, HY4 Flash, Inkling 2 Mini, Muse Spark Open, Nemotron 3 Ultra, Nemotron 3.5 Lightning 30B A3B, Qwen 4 Max and Ember-1.
+
+### Flex
+
+You give up speed, not reliability. 50% off Standard at slower speeds, and your requests aren’t preempted. Built for background agents and jobs that don’t need real-time responses. Available on DeepSeek V4.1 Flash 1017, GLM 5.3 and GLM 5.3 Flash.
+
+### Highlighted Serverless rates: Standard and Priority
+
+USD per 1M tokens.
+
+| Model | Input | Cached input | Output | Priority (input / cached / output) |
+| --- | --- | --- | --- | --- |
+| Ember-1 | $3.00 | $0.30 | $15.00 | $3.75 / $0.375 / $18.75 |
+| Kimi K3 | $3.00 | $0.30 | $15.00 | $3.75 / $0.375 / $18.75 |
+| Kimi K3.1 Pro | $2.00 | $0.20 | $10.00 | $3.00 / $0.30 / $15.00 |
+| Qwen 3.8 Max | $2.00 | $0.25 | $6.00 | $3.00 / $0.375 / $9.00 |
+| GLM 5.3 | $1.40 | $0.26 | $4.40 | $1.75 / $0.325 / $5.50 |
+| Muse Spark Open | $1.25 | $0.15 | $4.25 | $1.875 / $0.225 / $6.375 |
+| NVIDIA Nemotron 3 Ultra (Preview) | $0.60 | $0.12 | $2.40 | $0.75 / $0.15 / $3.00 |
+| DeepSeek V4.1 Flash | $0.30 | $0.006 | $1.20 | $0.375 / $0.0075 / $1.50 |
+| DeepSeek V4.1 Flash 1017 | $0.30 | $0.006 | $1.20 | $0.375 / $0.0075 / $1.50 |
+| MiniMax M3 | $0.30 | $0.06 | $1.20 | $0.45 / $0.09 / $1.80 |
+| GLM 5.3 Flash | $0.15 | $0.03 | $0.50 | $0.1875 / $0.0375 / $0.625 |
+| OpenAI GPT OSS 120B | $0.15 | $0.015 | $0.60 | $0.18 / $0.018 / $0.72 |
+| NVIDIA Nemotron 3.5 Lightning 30B A3B | $0.05 | $0.01 | $0.20 | $0.0625 / $0.0125 / $0.25 |
+
+Highlighted Serverless rates, Standard and Priority (USD per 1M tokens)
+
+### Spot rates
+
+USD per 1M tokens.
+
+US-only Serverless is available on select models at a premium (varies by model); [see pricing here](https://docs.fireworks.ai/serverless/us-only-serverless). Models not listed here are priced by size.
+
+[See all models and rates](https://docs.fireworks.ai/serverless/pricing)
+
+| Model | Tier | Cached input | Uncached input | Output |
+| --- | --- | --- | --- | --- |
+| GLM 5.3 | Standard | $0.26 | $1.40 | $4.40 |
+| GLM 5.3 | Spot | $0.13 | $0.70 | $2.20 |
+| GLM 5.3 Flash | Standard | $0.03 | $0.15 | $0.50 |
+| GLM 5.3 Flash | Spot | $0.015 | $0.075 | $0.25 |
+| Kimi K3 | Standard | $0.30 | $3.00 | $15.00 |
+| Kimi K3 | Spot | $0.15 | $1.50 | $7.50 |
+| Kimi K3.1 Pro | Standard | $0.20 | $2.00 | $10.00 |
+| Kimi K3.1 Pro | Spot | $0.10 | $1.00 | $5.00 |
+| DeepSeek V4.1 Flash | Standard | $0.006 | $0.30 | $1.20 |
+| DeepSeek V4.1 Flash | Spot | $0.003 | $0.15 | $0.60 |
+| DeepSeek V4.1 Flash 1017 | Standard | $0.006 | $0.30 | $1.20 |
+| DeepSeek V4.1 Flash 1017 | Spot | $0.003 | $0.15 | $0.60 |
+| HY4 Flash | Standard | $0.003 | $0.07 | $0.281 |
+| HY4 Flash | Spot | $0.0015 | $0.035 | $0.1405 |
+| Inkling 2 Mini | Standard | $0.015 | $0.15 | $0.50 |
+| Inkling 2 Mini | Spot | $0.0075 | $0.075 | $0.25 |
+| Muse Spark Open | Standard | $0.15 | $1.25 | $4.25 |
+| Muse Spark Open | Spot | $0.075 | $0.625 | $2.125 |
+| Nemotron 3 Ultra | Standard | $0.12 | $0.60 | $2.40 |
+| Nemotron 3 Ultra | Spot | $0.06 | $0.30 | $1.20 |
+| Nemotron 3.5 Lightning 30B A3B | Standard | $0.01 | $0.05 | $0.20 |
+| Nemotron 3.5 Lightning 30B A3B | Spot | $0.005 | $0.025 | $0.10 |
+| Qwen 4 Max | Standard | $0.075 | $1.50 | $4.50 |
+| Qwen 4 Max | Spot | $0.0375 | $0.75 | $2.25 |
+| Ember-1 | Standard | $0.30 | $3.00 | $15.00 |
+| Ember-1 | Spot | $0.15 | $1.50 | $7.50 |
+
+Spot rates (USD per 1M tokens)
+
+### Flex rates
+
+USD per 1M tokens.
+
+| Model | Tier | Cached input | Uncached input | Output |
+| --- | --- | --- | --- | --- |
+| DeepSeek V4.1 Flash 1017 | Standard | $0.006 | $0.30 | $1.20 |
+| DeepSeek V4.1 Flash 1017 | Flex | $0.003 | $0.15 | $0.60 |
+| GLM 5.3 | Standard | $0.26 | $1.40 | $4.40 |
+| GLM 5.3 | Flex | $0.13 | $0.70 | $2.20 |
+| GLM 5.3 Flash | Standard | $0.03 | $0.15 | $0.50 |
+| GLM 5.3 Flash | Flex | $0.015 | $0.075 | $0.25 |
+
+Flex rates (USD per 1M tokens)
+
+### Embeddings
+
+| Base model | Price |
+| --- | --- |
+| Up to 150M parameters | $0.008 |
+| 150M to 350M parameters | $0.016 |
+| Qwen3 8B | $0.10 |
+
+Embeddings (USD per 1M input tokens)
+
+## Lower the cost of every finished task.
+
+Token price is one input. Cache hits, the mode you choose and the model each turn goes to decide the rest.
+
+### Keep context cached
+
+Session affinity keeps each agent on the server that already holds its context. Long runs reach cache hit rates up to 99.6%.
+
+[Prompt caching](https://docs.fireworks.ai/guides/prompt-caching)
+
+### Send background work to Spot
+
+Take 50% off for traffic that can retry or fall back
+
+[Spot Serverless](https://docs.fireworks.ai/guides/spot-serverless)
+
+### Route each turn
+
+Send routine work to open models and save premium models for the turns that earn it.
+
+## Pick your training path, from co-development with our proven researchers to running your own loop.
+
+Train at the rates below, then serve a fine-tuned model on Serverless or a Dedicated Deployment. See our inference rates or talk to us about a custom deployment.
+
+FREE THROUGH JANUARY 7
+
+## Train Inkling 2 Small and GLM-5.3-Flash for free
+
+Take control of your model’s quality, speed, and cost. Run training experiments with your coding agent or directly via the Serverless Training API.
+
+[Start training for free](https://app.fireworks.ai/dashboard/fine-tuning/create)
+
+### Serverless Training API
+
+**By model · see table below**
+
+Customize your own training loop
+
+**Best for:** ML engineers and ML researchers
+
+- Write your loop in Python and attach to an always-on trainer pool
+- Nothing to provision, no idle cost. You pay for the tokens you prefill, sample and train
+- LoRA on popular models, including RL
+
+[Start training](https://docs.fireworks.ai/fine-tuning/training-api/serverless)
+
+### Dedicated Training API
+
+**From $8.00 / GPU-hour**
+
+You run the loop, at full scale
+
+**Best for:** Advanced research teams
+
+- Provisioned trainers and deployments
+- Full-parameter training, the largest MoE models, longer context and higher LoRA ranks
+- Billed at On Demand GPU rates
+
+[Talk to us](https://fireworks.ai/contact)
+
+We build with you
+
+## Forward-deployed researchers and engineers train your model with your team, from eval design through production.
+
+Priced per engagement.
+
+[Talk to Fireworks Labs](https://fireworks.ai/contact-training)
+
+### Serverless Training API
+
+Billed per 1M tokens you prefill, sample and train. Repeated prefixes bill 80% off.
+
+| Base model | Context | Prefill | Cached prefill | Sample | Train |
+| --- | --- | --- | --- | --- | --- |
+| Kimi K3 | 192K | $10.87 | $2.17 | $27.11 | $32.55 |
+| Muse Spark Open | 256K | $6.19 | $1.239 | $15.48 | $18.58 |
+| GLM 5.3 | 256K | $4.86 | $0.972 | $12.15 | $14.58 |
+| GLM 5.3 Flash | 195K | $2.96 | $0.593 | $7.41 | $8.89 |
+| Muse Glimmer 30B | 128K | $1.96 | $0.39 | $4.88 | $5.86 |
+| Qwen 3.8 27B | 128K | $1.86 | $0.372 | $5.595 | $4.103 |
+| DeepSeek V4.1 Flash 1017 | 256K | $0.60 | $0.12 | $3.60 | $4.98 |
+| NVIDIA Nemotron 3.5 Super VL 120B | 256K | $0.57 | $0.114 | $1.44 | $2.32 |
+| Qwen 3.6 35B A3B | 256K | $0.45 | $0.09 | $1.335 | $2.14 |
+
+Serverless Training API (USD per 1M tokens)
+
+### Dedicated Training API
+
+Billed per GPU-hour at the GPU rates below.
+
+[See GPU rates](https://fireworks.ai/pricing#gpu-rates)
+
+## One GPU rate card for serving and training.
+
+On Demand bills per GPU-second and the Dedicated Training API per GPU-hour, from the same rates. No charge for On Demand start-up time.
+
+[Talk to us about reserved capacity](https://fireworks.ai/contact)
+
+### GPU rates
+
+Idle deployments scale to zero after one hour by default. Region-restricted deployments are priced at 1.5x. Reserve GPUs, typically for one year, for guaranteed capacity, higher quotas, lower hourly rates and early access to new regions and hardware.
+
+| GPU | Per minute | Per hour |
+| --- | --- | --- |
+| H100 80 GB | $0.134 | $8.00 |
+| H200 141 GB | $0.134 | $8.00 |
+| B200 180 GB | $0.217 | $13.00 |
+| B300 288 GB | $0.250 | $15.00 |
+| GB300 288 GB | $0.334 | $20.00 |
+
+GPU rates (USD)
+
+## Buy the way you already buy.
+
+### Azure
+
+Fireworks is a first-party provider in Microsoft Foundry, so usage counts toward your Microsoft Azure Consumption Commitment.
+
+### Volume
+
+Discounts are available for bulk and prepaid purchases. Contracted customers can move to post-paid invoicing.
+
+### Control
+
+Set monthly spend limits, and tag requests by team, project and environment for chargeback.
+
+### Security
+
+Zero data retention by default. SOC 2 Type II, ISO 27001, 27701 and 42001, and HIPAA with a BAA.
+
+[Visit the trust center](https://trust.fireworks.ai/)
+
+FAQs
+
+## Questions we hear before the first invoice
+
+### How does billing work?
+
+### Can I cap what I spend?
+
+### How is prompt caching billed?
+
+### What happens when we go over our reservation?
+
+### When should we move from Serverless to On Demand?
+
+### Does serving a trained model cost extra?
+
+### How is Fireworks Sovereign priced?
+
+## Choose how you pay for Nexus
+
+Save with a monthly plan, or talk to us about Enterprise.
+
+### Pro
+
+For individual developers.
+
+$8/ month
+
+[Try Nexus](https://nexus.fireworks.ai/signup?fw_exp=nexus&utm_content=pricing-page)
+
+- The right model for each task
+- Open models included
+- Usage against your plan cap
+- Works with your AI tools
+
+### Team
+
+For teams, with usage per member.
+
+$10per seat / month
+
+[Try Nexus](https://nexus.fireworks.ai/signup?fw_exp=nexus&utm_content=pricing-page)
+
+- Everything in Pro
+- Up to 200 seats
+- Members, seats and billing
+- Higher usage per seat
+
+### Enterprise
+
+Custom terms and controls.
+
+Let’s talk
+
+[Contact sales](https://fireworks.ai/contact)
+
+- SSO, SCIM and audit logs
+- Groups and Model Policy
+- Account, user and group limits
+- Custom terms and support
+
+Prices in USD. Taxes may apply.
+
+## Questions? Talk to an expert today.
+
+Get in touch to discuss your goals, workloads, and find the best deployment option for your business.
+
+[Talk to an expert](https://fireworks.ai/contact)

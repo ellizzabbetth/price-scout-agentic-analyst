@@ -1,0 +1,862 @@
+<!DOCTYPE html><html lang="en"><body><div id="__next"><div class="mui-style-6ftedq"><div class="MuiBox-root mui-style-16yk86w">We use essential cookies to make our site work. With your consent, we may also use non-essential cookies to improve user experience and analyze website traffic…</div><div class="mui-style-av3g5w"></div></div><div class="mui-style-d4nlmw"><div class="MuiBox-root mui-style-1tmgsi6"><div class="mui-style-ugnjw0"><div class="MuiBox-root mui-style-mop3qh"></div></div></div><div class="MuiBox-root mui-style-esowgc"><div class="MuiTabs-root MuiTabs-horizontal"><div class="MuiBox-root mui-style-20uti4"><div class="MuiContainer-root MuiContainer-maxWidthLg mui-style-1j56jpl"><div class="MuiBox-root mui-style-xry3zd"><div class="mui-style-1f6b2fu"><div class="mui-style-1njtgtg"><div class="mui-style-exfea1"><div class="MuiBox-root mui-style-kbn7if"><div class="mui-style-tqoe27"><div class="MuiBox-root mui-style-nok893"><img alt="deepseek-ai logo" loading="lazy" width="16" height="16" decoding="async" data-nimg="1" style="color:transparent;border-radius:4px;width:100%;height:100%;object-fit:cover" src="https://deepinfra.com/_next/static/media/deepseek.b1ec6c4e.svg"></div><p class="MuiTypography-root MuiTypography-body1 mui-style-1wyj3f5">deepseek-ai<!-- -->/</p></div><h1 class="MuiTypography-root MuiTypography-h1 mui-style-tzdre1">DeepSeek-V3</h1></div></div><div class="mui-style-h3wn0g"><div class="mui-style-uvdnd4"><div class=" mui-style-1e66r3a"><p class="MuiTypography-root MuiTypography-body1 mui-style-npuw1g">$0.32</p><p class="MuiTypography-root MuiTypography-body1 mui-style-v0lnij"> in</p><p class="MuiTypography-root MuiTypography-body1 mui-style-npuw1g">$0.89</p><p class="MuiTypography-root MuiTypography-body1 mui-style-fbceri"> out</p><p class="MuiTypography-root MuiTypography-body1 mui-style-fbceri"> / 1M tokens</p></div></div><div class="MuiBox-root mui-style-1hkpgdo"><table class="MuiTable-root mui-style-wqxxff"><thead class="MuiTableHead-root mui-style-1wbz3t9"><tr class="MuiTableRow-root MuiTableRow-head mui-style-10blhwb"><th class="MuiTableCell-root MuiTableCell-head MuiTableCell-sizeSmall mui-style-148puoq" scope="col">Tier</th><th class="MuiTableCell-root MuiTableCell-head MuiTableCell-alignRight MuiTableCell-sizeSmall mui-style-1n7no0l" scope="col">Input</th><th class="MuiTableCell-root MuiTableCell-head MuiTableCell-alignRight MuiTableCell-sizeSmall mui-style-1n7no0l" scope="col">Output</th></tr></thead><tbody class="MuiTableBody-root mui-style-1xnox0e"><tr class="MuiTableRow-root mui-style-qe4nmu"><td class="MuiTableCell-root MuiTableCell-body MuiTableCell-sizeSmall mui-style-11oq7f2"><div class="mui-style-ct9q29">Flex<span class="MuiBox-root mui-style-68di50"> (0.8×)</span><a class="MuiBox-root mui-style-ym1zfx" href="https://docs.deepinfra.com/chat/overview#flex" target="_blank" rel="noopener noreferrer">Learn More</a></div></td><td class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignRight MuiTableCell-sizeSmall mui-style-1fda22i">$0.256</td><td class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignRight MuiTableCell-sizeSmall mui-style-1fda22i">$0.712</td></tr></tbody></table><p class="MuiTypography-root MuiTypography-body1 mui-style-1emal5i">per 1M tokens</p></div></div><p class="MuiTypography-root MuiTypography-body1 mui-style-1xfohoa">DeepSeek-V3, a strong Mixture-of-Experts (MoE) language model with 671B total parameters with 37B activated for each token. To achieve efficient inference and cost-effective training, DeepSeek-V3 adopts Multi-head Latent Attention (MLA) and DeepSeekMoE architectures, which were thoroughly validated in DeepSeek-V2. </p><div class="mui-style-17outbb"><a class="MuiButtonBase-root MuiChip-root MuiChip-filled MuiChip-sizeMedium MuiChip-colorDefault MuiChip-clickable MuiChip-clickableColorDefault MuiChip-filledDefault mui-style-1vb8k6s" tabindex="0" href="https://deepinfra.com/dash/deployments?new=custom-llm&amp;base_model=deepseek-ai%2FDeepSeek-V3" aria-label="Deploy this model as a private dedicated endpoint, paid by GPU time usage"><span class="MuiChip-label MuiChip-labelMedium mui-style-9iedg7">Deploy Private Endpoint</span><span class="MuiTouchRipple-root mui-style-w0pj6f"></span></a><div class="MuiChip-root MuiChip-filled MuiChip-sizeMedium MuiChip-colorDefault MuiChip-filledDefault mui-style-3kvlx8" aria-label="Lower-cost tier for batch and async jobs that can wait. Requests can queue or fail when a model is busy"><span class="MuiChip-label MuiChip-labelMedium mui-style-9iedg7">Supports Flex Tier</span></div><div class="MuiChip-root MuiChip-filled MuiChip-sizeMedium MuiChip-colorDefault MuiChip-filledDefault mui-style-3kvlx8"><span class="MuiChip-label MuiChip-labelMedium mui-style-9iedg7">Public</span></div><div class="MuiChip-root MuiChip-filled MuiChip-sizeMedium MuiChip-colorDefault MuiChip-filledDefault mui-style-3kvlx8" aria-label="Zero data retention. This model is hosted by DeepInfra. Your prompts and outputs are not stored."><span class="MuiChip-label MuiChip-labelMedium mui-style-9iedg7">Zero retention</span></div><div class="MuiChip-root MuiChip-filled MuiChip-sizeMedium MuiChip-colorDefault MuiChip-filledDefault mui-style-3kvlx8" aria-label="Quantization"><span class="MuiChip-label MuiChip-labelMedium mui-style-9iedg7">fp4</span></div><div class="MuiChip-root MuiChip-filled MuiChip-sizeMedium MuiChip-colorDefault MuiChip-filledDefault mui-style-3kvlx8" aria-label="Maximum Context Size (Input + Output)"><span class="MuiChip-label MuiChip-labelMedium mui-style-9iedg7">163,840</span></div><div class="MuiChip-root MuiChip-filled MuiChip-sizeMedium MuiChip-colorDefault MuiChip-filledDefault mui-style-3kvlx8"><span class="MuiChip-label MuiChip-labelMedium mui-style-9iedg7">JSON</span></div><div class="MuiChip-root MuiChip-filled MuiChip-sizeMedium MuiChip-colorDefault MuiChip-filledDefault mui-style-3kvlx8" aria-label="Function calling support"><span class="MuiChip-label MuiChip-labelMedium mui-style-9iedg7">Function</span></div><a class="MuiButtonBase-root MuiChip-root MuiChip-filled MuiChip-sizeMedium MuiChip-colorDefault MuiChip-clickable MuiChip-clickableColorDefault MuiChip-filledDefault mui-style-1vb8k6s" tabindex="0" href="https://huggingface.co/deepseek-ai/DeepSeek-V3"><span class="MuiChip-label MuiChip-labelMedium mui-style-9iedg7">Project</span><span class="MuiTouchRipple-root mui-style-w0pj6f"></span></a><a class="MuiButtonBase-root MuiChip-root MuiChip-filled MuiChip-sizeMedium MuiChip-colorDefault MuiChip-clickable MuiChip-clickableColorDefault MuiChip-filledDefault mui-style-1vb8k6s" tabindex="0" href="https://huggingface.co/deepseek-ai/DeepSeek-V3/blob/main/LICENSE-MODEL"><span class="MuiChip-label MuiChip-labelMedium mui-style-9iedg7">License</span><span class="MuiTouchRipple-root mui-style-w0pj6f"></span></a><a class="MuiButtonBase-root MuiChip-root MuiChip-filled MuiChip-sizeMedium MuiChip-colorDefault MuiChip-clickable MuiChip-clickableColorDefault MuiChip-filledDefault mui-style-1vb8k6s" tabindex="0" href="https://deepinfra.com/deepseek"><span class="MuiChip-label MuiChip-labelMedium mui-style-9iedg7">DeepSeek</span><span class="MuiTouchRipple-root mui-style-w0pj6f"></span></a></div></div><div class="MuiBox-root mui-style-ruapjk"><img src="https://shared.deepinfra.com/models/deepseek-ai/DeepSeek-V3/cover_image.8e84763e53c3f507b73dd67368d030a188a74df8923da52e8fea219529a73339.webp" alt="deepseek-ai/DeepSeek-V3 cover image" width="768" height="768" style="width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:10px;border:1px solid rgba(255, 255, 255, 0.16)" loading="lazy" crossorigin="anonymous"></div></div></div></div></div><div class="MuiContainer-root MuiContainer-maxWidthLg mui-style-1k0ykw"><div role="tablist" class="MuiTabsList-root MuiTabsList-horizontal mui-style-1i57mis"><a role="tab" aria-controls=":R55a9m:-P-1" id=":R55a9m:-T-1" aria-selected="false" class="MuiTab-root last mui-style-1duwrdg" href="https://deepinfra.com/deepseek-ai/DeepSeek-V3/api">api</a></div></div><div aria-labelledby=":R55a9m:-T-0" id=":R55a9m:-P-0" role="tabpanel" class="MuiTabPanel-root"><div class="MuiContainer-root MuiContainer-maxWidthLg mui-style-a9yjfl"><div class="MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 MuiCard-root mui-style-1q1u3jl"><div class="MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-2 mui-style-isbt42"><div class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12 MuiGrid-grid-md-8 mui-style-efwuvd"><div class="MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 MuiCard-root mui-style-1xwf42x"><div class="MuiBox-root mui-style-8rfa5" id="chat-body-wrap"><div class="MuiBox-root mui-style-0" id="chat-body"><div class="mui-style-1i43dhb"><div class="MuiBox-root mui-style-5twdga"><div class="mui-style-1sz69yk"><div class="MuiBox-root mui-style-0"><img src="https://shared.deepinfra.com/models/deepseek-ai/DeepSeek-V3/cover_image.8e84763e53c3f507b73dd67368d030a188a74df8923da52e8fea219529a73339.webp" alt="deepseek-ai/DeepSeek-V3 cover image" width="32" height="32" loading="lazy" crossorigin="anonymous" style="width: 32px; height: 32px; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 32px;"></div><div class="MuiBox-root mui-style-n1c69o"><h6 class="MuiTypography-root MuiTypography-h6 mui-style-1orpxfl">DeepSeek V3</h6><div class="MuiBox-root mui-style-1kz9qdy"><div class="MuiBox-root mui-style-1r2g9hi"><p>Ask me anything</p></div></div></div></div></div></div></div></div><div class="MuiBox-root mui-style-1wxkkg7"><div class="mui-style-z99otj"><div class="mui-style-aiswy6"><div class="MuiBox-root mui-style-vzdd3i"><div class="mui-style-1pujicl"><div aria-label="seconds" class=" mui-style-12mq65g"><span class="MuiTypography-root MuiTypography-body1 value mui-style-nkzid2">0.00</span><span class="MuiTypography-root MuiTypography-body1 stat mui-style-jkcisd">s</span></div></div></div><div class="MuiBox-root mui-style-i9gxme"></div><div class="mui-style-149sczi"><div class="MuiBox-root mui-style-0" aria-label="Regenerate last response"></div><div class="MuiBox-root mui-style-0" aria-label="Clear chat"></div></div></div><div class="MuiBox-root mui-style-o84s4u"><div class="MuiInputBase-root MuiInputBase-colorPrimary Mui-disabled MuiInputBase-multiline mui-style-17ls8eb"></div></div></div><div class="MuiBox-root mui-style-1q7njkh"><div class="mui-style-1jyljkf"><p class="MuiTypography-root MuiTypography-body1 mui-style-af1i9l">You need to log in to use this model</p><a class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-disableElevation MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-disableElevation mui-style-vfwhlk" tabindex="0" href="https://deepinfra.com/login?from=%2Fdeepseek-ai%2FDeepSeek-V3">Log in</a></div></div></div></div></div><div class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12 MuiGrid-grid-md-4 mui-style-19egsyp"><div class="MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 MuiCard-root mui-style-1fqfeho"><div class="mui-style-18s24gx"><p class="MuiTypography-root MuiTypography-body1 mui-style-1lw6619">Settings</p></div><div class="MuiCollapse-root MuiCollapse-vertical MuiCollapse-entered mui-style-c4sutr" style="min-height:0px"><div class="MuiCollapse-wrapper MuiCollapse-vertical mui-style-hboir5"><div class="MuiCollapse-wrapperInner MuiCollapse-vertical mui-style-8atqhb"><div class="MuiBox-root mui-style-nayn71"><div class="mui-style-ezo8cf"><div class="mui-style-1k0eiae"><p class="MuiTypography-root MuiTypography-body1 MuiTypography-gutterBottom mui-style-16slkwq">System Prompt</p><div class="MuiFormControl-root MuiTextField-root mui-style-i44wyl"><div class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-formControl MuiInputBase-multiline mui-style-12skc2s"><fieldset aria-hidden="true" class="MuiOutlinedInput-notchedOutline mui-style-nqlg3w"><legend class="mui-style-ihdtdm"><span class="notranslate">​</span></legend></fieldset></div></div><p class="MuiFormHelperText-root mui-style-xxpgti">Tweak the overall style and tone of the conversation by giving some 'master' instructions. (Default: Be a helpful assistant)</p></div><div class="mui-style-1k0eiae"><p class="MuiTypography-root MuiTypography-body1 MuiTypography-gutterBottom mui-style-16slkwq" id="max_new_tokens-label">Max New Tokens</p><div class="MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-2 mui-style-3nargb"><div class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12 mui-style-15j76c0"><div class="MuiFormControl-root MuiTextField-root mui-style-feqhe6"><div class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-formControl mui-style-hqiixo"><fieldset aria-hidden="true" class="MuiOutlinedInput-notchedOutline mui-style-nqlg3w"><legend class="mui-style-ihdtdm"><span class="notranslate">​</span></legend></fieldset></div></div></div></div><p class="MuiFormHelperText-root mui-style-xxpgti">maximum length of the newly generated text. If explicitly set to None it will be the model's max context length minus input length or 65536, whichever is smaller (Default: empty, 1 ≤ max_new_tokens ≤ 1000000)</p></div><div class="mui-style-1k0eiae"><p class="MuiTypography-root MuiTypography-body1 MuiTypography-gutterBottom mui-style-16slkwq" id="temperature-label">Temperature</p><div class="MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-2 mui-style-3nargb"><div class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-4 mui-style-1udb513"><div class="MuiFormControl-root MuiTextField-root mui-style-feqhe6"><div class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-formControl mui-style-hqiixo"><fieldset aria-hidden="true" class="MuiOutlinedInput-notchedOutline mui-style-nqlg3w"><legend class="mui-style-ihdtdm"><span class="notranslate">​</span></legend></fieldset></div></div></div><div class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-8 mui-style-45ujxc"><span id="temperature" class="MuiSlider-root MuiSlider-colorPrimary MuiSlider-sizeMedium mui-style-1pplczk"><span class="MuiSlider-rail mui-style-b04pc9"></span><span class="MuiSlider-track mui-style-1t2bqnt" style="left: 0%; width: 70%;"></span><span data-index="0" data-focusvisible="false" class="MuiSlider-thumb MuiSlider-thumbColorPrimary MuiSlider-thumbSizeMedium mui-style-1f2jepj" style="left: 70%;"></span></span></div></div><p class="MuiFormHelperText-root mui-style-xxpgti">temperature to use for sampling. 0 means the output is deterministic. Values greater than 1 encourage more diversity (Default: 0.7, 0 ≤ temperature ≤ 1)</p></div><div class="mui-style-1k0eiae"><p class="MuiTypography-root MuiTypography-body1 MuiTypography-gutterBottom mui-style-16slkwq" id="top_p-label">Top P</p><div class="MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-2 mui-style-3nargb"><div class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12 mui-style-15j76c0"><div class="MuiFormControl-root MuiTextField-root mui-style-feqhe6"><div class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-formControl mui-style-hqiixo"><fieldset aria-hidden="true" class="MuiOutlinedInput-notchedOutline mui-style-nqlg3w"><legend class="mui-style-ihdtdm"><span class="notranslate">​</span></legend></fieldset></div></div></div></div><p class="MuiFormHelperText-root mui-style-xxpgti">Sample from the set of tokens with highest probability such that sum of probabilies is higher than p. Lower values focus on the most probable tokens.Higher values sample more low-probability tokens (Default: 0.9, 0 &lt; top_p ≤ 1)</p></div><div class="mui-style-1k0eiae"><p class="MuiTypography-root MuiTypography-body1 MuiTypography-gutterBottom mui-style-16slkwq" id="min_p-label">Min P</p><div class="MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-2 mui-style-3nargb"><div class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-4 mui-style-1udb513"><div class="MuiFormControl-root MuiTextField-root mui-style-feqhe6"><div class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-formControl mui-style-hqiixo"><fieldset aria-hidden="true" class="MuiOutlinedInput-notchedOutline mui-style-nqlg3w"><legend class="mui-style-ihdtdm"><span class="notranslate">​</span></legend></fieldset></div></div></div><div class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-8 mui-style-45ujxc"><span id="min_p" class="MuiSlider-root MuiSlider-colorPrimary MuiSlider-sizeMedium mui-style-1pplczk"><span class="MuiSlider-rail mui-style-b04pc9"></span><span class="MuiSlider-track mui-style-1t2bqnt" style="left: 0%; width: 0%;"></span><span data-index="0" data-focusvisible="false" class="MuiSlider-thumb MuiSlider-thumbColorPrimary MuiSlider-thumbSizeMedium mui-style-1f2jepj" style="left: 0%;"></span></span></div></div><p class="MuiFormHelperText-root mui-style-xxpgti">Float that represents the minimum probability for a token to be considered, relative to the probability of the most likely token. Must be in [0, 1]. Set to 0 to disable this. (Default: 0, 0 ≤ min_p ≤ 1)</p></div><div class="mui-style-1k0eiae"><p class="MuiTypography-root MuiTypography-body1 MuiTypography-gutterBottom mui-style-16slkwq" id="top_k-label">Top K</p><div class="MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-2 mui-style-3nargb"><div class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12 mui-style-15j76c0"><div class="MuiFormControl-root MuiTextField-root mui-style-feqhe6"><div class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-formControl mui-style-hqiixo"><fieldset aria-hidden="true" class="MuiOutlinedInput-notchedOutline mui-style-nqlg3w"><legend class="mui-style-ihdtdm"><span class="notranslate">​</span></legend></fieldset></div></div></div></div><p class="MuiFormHelperText-root mui-style-xxpgti">Sample from the best k (number of) tokens. 0 means off (Default: 0, 0 ≤ top_k &lt; 1000)</p></div><div class="mui-style-1k0eiae"><p class="MuiTypography-root MuiTypography-body1 MuiTypography-gutterBottom mui-style-16slkwq" id="repetition_penalty-label">Repetition Penalty</p><div class="MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-2 mui-style-3nargb"><div class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-4 mui-style-1udb513"><div class="MuiFormControl-root MuiTextField-root mui-style-feqhe6"><div class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-formControl mui-style-hqiixo"><fieldset aria-hidden="true" class="MuiOutlinedInput-notchedOutline mui-style-nqlg3w"><legend class="mui-style-ihdtdm"><span class="notranslate">​</span></legend></fieldset></div></div></div><div class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-8 mui-style-45ujxc"><span id="repetition_penalty" class="MuiSlider-root MuiSlider-colorPrimary MuiSlider-sizeMedium mui-style-1pplczk"><span class="MuiSlider-rail mui-style-b04pc9"></span><span class="MuiSlider-track mui-style-1t2bqnt" style="left: 0%; width: 19.8397%;"></span><span data-index="0" data-focusvisible="false" class="MuiSlider-thumb MuiSlider-thumbColorPrimary MuiSlider-thumbSizeMedium mui-style-1f2jepj" style="left: 19.8397%;"></span></span></div></div><p class="MuiFormHelperText-root mui-style-xxpgti">repetition penalty. Value of 1 means no penalty, values greater than 1 discourage repetition, smaller than 1 encourage repetition. (Default: 1, 0.01 ≤ repetition_penalty ≤ 5)</p></div><div class="mui-style-1drmhco"><h6 class="MuiTypography-root MuiTypography-subtitle1 mui-style-5i4lxn">stop</h6><div class="mui-style-95g4uk"><h6 class="MuiTypography-root MuiTypography-subtitle2 mui-style-93v6wz">You can add more items with the button on the right</h6></div><div class="mui-style-95g4uk"><div class="MuiFormControl-root MuiTextField-root mui-style-15zjrvx"><div class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-formControl mui-style-hqiixo"><fieldset aria-hidden="true" class="MuiOutlinedInput-notchedOutline mui-style-nqlg3w"><legend class="mui-style-ihdtdm"><span class="notranslate">​</span></legend></fieldset></div></div></div></div><div class="mui-style-1k0eiae"><p class="MuiTypography-root MuiTypography-body1 MuiTypography-gutterBottom mui-style-16slkwq">Response Format</p><div class="MuiFormControl-root MuiTextField-root mui-style-i44wyl"><div class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-formControl mui-style-hqiixo"><div tabindex="0" role="button" aria-expanded="false" aria-haspopup="listbox" aria-labelledby="response_format" id="response_format" class="MuiSelect-select MuiSelect-outlined MuiInputBase-input MuiOutlinedInput-input mui-style-omk2p8">none</div><fieldset aria-hidden="true" class="MuiOutlinedInput-notchedOutline mui-style-nqlg3w"><legend class="mui-style-ihdtdm"><span class="notranslate">​</span></legend></fieldset></div></div><p class="MuiFormHelperText-root mui-style-xxpgti">How to format the response</p></div><div class="mui-style-1k0eiae"><p class="MuiTypography-root MuiTypography-body1 MuiTypography-gutterBottom mui-style-16slkwq" id="presence_penalty-label">Presence Penalty</p><div class="MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-2 mui-style-3nargb"><div class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-4 mui-style-1udb513"><div class="MuiFormControl-root MuiTextField-root mui-style-feqhe6"><div class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-formControl mui-style-hqiixo"><fieldset aria-hidden="true" class="MuiOutlinedInput-notchedOutline mui-style-nqlg3w"><legend class="mui-style-ihdtdm"><span class="notranslate">​</span></legend></fieldset></div></div></div><div class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-8 mui-style-45ujxc"><span id="presence_penalty" class="MuiSlider-root MuiSlider-colorPrimary MuiSlider-sizeMedium mui-style-1pplczk"><span class="MuiSlider-rail mui-style-b04pc9"></span><span class="MuiSlider-track mui-style-1t2bqnt" style="left: 0%; width: 50%;"></span><span data-index="0" data-focusvisible="false" class="MuiSlider-thumb MuiSlider-thumbColorPrimary MuiSlider-thumbSizeMedium mui-style-1f2jepj" style="left: 50%;"></span></span></div></div><p class="MuiFormHelperText-root mui-style-xxpgti">Positive values penalize new tokens based on whether they appear in the text so far, increasing the model's likelihood to talk about new topics. (Default: 0, -2 ≤ presence_penalty ≤ 2)</p></div><div class="mui-style-1k0eiae"><p class="MuiTypography-root MuiTypography-body1 MuiTypography-gutterBottom mui-style-16slkwq" id="frequency_penalty-label">Frequency Penalty</p><div class="MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-2 mui-style-3nargb"><div class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-4 mui-style-1udb513"><div class="MuiFormControl-root MuiTextField-root mui-style-feqhe6"><div class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-formControl mui-style-hqiixo"><fieldset aria-hidden="true" class="MuiOutlinedInput-notchedOutline mui-style-nqlg3w"><legend class="mui-style-ihdtdm"><span class="notranslate">​</span></legend></fieldset></div></div></div><div class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-8 mui-style-45ujxc"><span id="frequency_penalty" class="MuiSlider-root MuiSlider-colorPrimary MuiSlider-sizeMedium mui-style-1pplczk"><span class="MuiSlider-rail mui-style-b04pc9"></span><span class="MuiSlider-track mui-style-1t2bqnt" style="left: 0%; width: 50%;"></span><span data-index="0" data-focusvisible="false" class="MuiSlider-thumb MuiSlider-thumbColorPrimary MuiSlider-thumbSizeMedium mui-style-1f2jepj" style="left: 50%;"></span></span></div></div><p class="MuiFormHelperText-root mui-style-xxpgti">Positive values penalize new tokens based on how many times they appear in the text so far, increasing the model's likelihood to talk about new topics. (Default: 0, -2 ≤ frequency_penalty ≤ 2)</p></div><div class="mui-style-1k0eiae"><p class="MuiTypography-root MuiTypography-body1 MuiTypography-gutterBottom mui-style-16slkwq">User</p><div class="MuiFormControl-root MuiTextField-root mui-style-i44wyl"><div class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-formControl MuiInputBase-multiline mui-style-12skc2s"><fieldset aria-hidden="true" class="MuiOutlinedInput-notchedOutline mui-style-nqlg3w"><legend class="mui-style-ihdtdm"><span class="notranslate">​</span></legend></fieldset></div></div><p class="MuiFormHelperText-root mui-style-xxpgti">A unique identifier representing your end-user, which can help monitor and detect abuse. Avoid sending us any identifying information. We recommend hashing user identifiers.. (Default: empty)</p></div><div class="mui-style-1k0eiae"><p class="MuiTypography-root MuiTypography-body1 MuiTypography-gutterBottom mui-style-16slkwq" id="seed-label">Seed</p><div class="MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-2 mui-style-3nargb"><div class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12 mui-style-15j76c0"><div class="MuiFormControl-root MuiTextField-root mui-style-feqhe6"><div class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-formControl mui-style-hqiixo"><fieldset aria-hidden="true" class="MuiOutlinedInput-notchedOutline mui-style-nqlg3w"><legend class="mui-style-ihdtdm"><span class="notranslate">​</span></legend></fieldset></div></div></div></div><p class="MuiFormHelperText-root mui-style-xxpgti">Seed for random number generator. If not provided, a random seed is used. Determinism is not guaranteed. (Default: empty, -9223372036854776000 ≤ seed &lt; 18446744073709552000)</p></div><div class="mui-style-1k0eiae"><p class="MuiTypography-root MuiTypography-body1 MuiTypography-gutterBottom mui-style-16slkwq">Prompt Cache Key</p><div class="MuiFormControl-root MuiTextField-root mui-style-i44wyl"><div class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-formControl MuiInputBase-multiline mui-style-12skc2s"><fieldset aria-hidden="true" class="MuiOutlinedInput-notchedOutline mui-style-nqlg3w"><legend class="mui-style-ihdtdm"><span class="notranslate">​</span></legend></fieldset></div></div><p class="MuiFormHelperText-root mui-style-xxpgti">A key to identify prompt cache for reuse across requests. If provided, the prompt will be cached and can be reused in subsequent requests with the same key.. (Default: empty)</p></div><div class="MuiBox-root mui-style-0"><p class="MuiTypography-root MuiTypography-body1 mui-style-ndmg05">Service tier</p><div class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-sizeSmall  mui-style-ksm5gp"><div tabindex="0" role="button" aria-expanded="false" aria-haspopup="listbox" class="MuiSelect-select MuiSelect-outlined MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputSizeSmall mui-style-1hfiarv">Default</div><fieldset aria-hidden="true" class="MuiOutlinedInput-notchedOutline mui-style-nqlg3w"><legend class="mui-style-ihdtdm"><span class="notranslate">​</span></legend></fieldset></div><p class="MuiTypography-root MuiTypography-body1 mui-style-axj59y">Choose the tier these requests run on</p></div></div></div><div class="MuiBox-root mui-style-qwswal"></div></div></div></div></div></div></div></div><div class="MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 MuiCard-root mui-style-1btdhds"><div class="mui-style-6siv1p"><div class="MuiTypography-root MuiTypography-h5 MuiTypography-gutterBottom mui-style-1yae0vo">Model Information</div></div><div class="MuiCollapse-root MuiCollapse-vertical MuiCollapse-entered mui-style-1rrvj0m" style="min-height:0px"><div class="MuiCollapse-wrapper MuiCollapse-vertical mui-style-hboir5"><div class="MuiCollapse-wrapperInner MuiCollapse-vertical mui-style-8atqhb"><div><div class="MuiBox-root mui-style-1r2g9hi">
+<!-- -->
+<!-- -->
+<div align="center">
+  <img src="https://github.com/deepseek-ai/DeepSeek-V2/blob/main/figures/logo.svg?raw=true" width="60%" alt="DeepSeek-V3">
+</div>
+<hr>
+<div align="center">
+  <a href="https://www.deepseek.com/">
+    <img alt="Homepage" src="https://github.com/deepseek-ai/DeepSeek-V2/blob/main/figures/badge.svg?raw=true" width="300" height="150">
+  </a>
+  <a href="https://chat.deepseek.com/">
+    <img alt="Chat" src="https://img.shields.io/badge/%F0%9F%A4%96%20Chat-DeepSeek%20V3-536af5?color=536af5&amp;logoColor=white">
+  </a>
+  <a href="https://huggingface.co/deepseek-ai">
+    <img alt="Hugging Face" src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-DeepSeek%20AI-ffc107?color=ffc107&amp;logoColor=white">
+  </a>
+</div>
+<div align="center">
+  <a href="https://discord.gg/Tc7c45Zzu5">
+    <img alt="Discord" src="https://img.shields.io/badge/Discord-DeepSeek%20AI-7289da?logo=discord&amp;logoColor=white&amp;color=7289da">
+  </a>
+  <a href="https://github.com/deepseek-ai/DeepSeek-V2/blob/main/figures/qr.jpeg?raw=true">
+    <img alt="Wechat" src="https://img.shields.io/badge/WeChat-DeepSeek%20AI-brightgreen?logo=wechat&amp;logoColor=white">
+  </a>
+  <a href="https://twitter.com/deepseek_ai">
+    <img alt="Twitter Follow" src="https://img.shields.io/badge/Twitter-deepseek_ai-white?logo=x&amp;logoColor=white">
+  </a>
+</div>
+<div align="center">
+  <a href="https://github.com/deepseek-ai/DeepSeek-V3/blob/main/LICENSE-CODE">
+    <img alt="Code License" src="https://img.shields.io/badge/Code_License-MIT-f5de53?&amp;color=f5de53">
+  </a>
+  <a href="https://github.com/deepseek-ai/DeepSeek-V3/blob/main/LICENSE-MODEL">
+    <img alt="Model License" src="https://img.shields.io/badge/Model_License-Model_Agreement-f5de53?&amp;color=f5de53">
+  </a>
+</div>
+<p align="center">
+  <a href="https://github.com/deepseek-ai/DeepSeek-V3/blob/main/DeepSeek_V3.pdf"><b>Paper Link</b>👁️</a>
+</p>
+<h2 id="user-content-1-introduction">1. Introduction</h2>
+<p>We present DeepSeek-V3, a strong Mixture-of-Experts (MoE) language model with 671B total parameters with 37B activated for each token.
+To achieve efficient inference and cost-effective training, DeepSeek-V3 adopts Multi-head Latent Attention (MLA) and DeepSeekMoE architectures, which were thoroughly validated in DeepSeek-V2.
+Furthermore, DeepSeek-V3 pioneers an auxiliary-loss-free strategy for load balancing and sets a multi-token prediction training objective for stronger performance.
+We pre-train DeepSeek-V3 on 14.8 trillion diverse and high-quality tokens, followed by Supervised Fine-Tuning and Reinforcement Learning stages to fully harness its capabilities.
+Comprehensive evaluations reveal that DeepSeek-V3 outperforms other open-source models and achieves performance comparable to leading closed-source models.
+Despite its excellent performance, DeepSeek-V3 requires only 2.788M H800 GPU hours for its full training.
+In addition, its training process is remarkably stable.
+Throughout the entire training process, we did not experience any irrecoverable loss spikes or perform any rollbacks.</p>
+<p align="center">
+  <img width="80%" src="https://deepinfra.com/deepseek-ai/figures/benchmark.png">
+</p>
+<h2 id="user-content-2-model-summary">2. Model Summary</h2>
+<hr>
+<p><strong>Architecture: Innovative Load Balancing Strategy and Training Objective</strong></p>
+<ul>
+<li>On top of the efficient architecture of DeepSeek-V2, we pioneer an auxiliary-loss-free strategy for load balancing, which minimizes the performance degradation that arises from encouraging load balancing.</li>
+<li>We investigate a Multi-Token Prediction (MTP) objective and prove it beneficial to model performance.
+It can also be used for speculative decoding for inference acceleration.</li>
+</ul>
+<hr>
+<p><strong>Pre-Training: Towards Ultimate Training Efficiency</strong></p>
+<ul>
+<li>We design an FP8 mixed precision training framework and, for the first time, validate the feasibility and effectiveness of FP8 training on an extremely large-scale model.</li>
+<li>Through co-design of algorithms, frameworks, and hardware, we overcome the communication bottleneck in cross-node MoE training, nearly achieving full computation-communication overlap.<br>
+This significantly enhances our training efficiency and reduces the training costs, enabling us to further scale up the model size without additional overhead.</li>
+<li>At an economical cost of only 2.664M H800 GPU hours, we complete the pre-training of DeepSeek-V3 on 14.8T tokens, producing the currently strongest open-source base model. The subsequent training stages after pre-training require only 0.1M GPU hours.</li>
+</ul>
+<hr>
+<p><strong>Post-Training: Knowledge Distillation from DeepSeek-R1</strong></p>
+<ul>
+<li>We introduce an innovative methodology to distill reasoning capabilities from the long-Chain-of-Thought (CoT) model, specifically from one of the DeepSeek R1 series models, into standard LLMs, particularly DeepSeek-V3. Our pipeline elegantly incorporates the verification and reflection patterns of R1 into DeepSeek-V3 and notably improves its reasoning performance. Meanwhile, we also maintain a control over the output style and length of DeepSeek-V3.</li>
+</ul>
+<hr>
+<h2 id="user-content-3-model-downloads">3. Model Downloads</h2>
+<div align="center">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-scroll" tabindex="0" role="region" aria-label="Table"><table><thead><tr><th style="text-align:center"><strong>Model</strong></th><th style="text-align:center"><strong>#Total Params</strong></th><th style="text-align:center"><strong>#Activated Params</strong></th><th style="text-align:center"><strong>Context Length</strong></th><th style="text-align:center"><strong>Download</strong></th></tr></thead><tbody><tr><td style="text-align:center">DeepSeek-V3-Base</td><td style="text-align:center">671B</td><td style="text-align:center">37B</td><td style="text-align:center">128K</td><td style="text-align:center"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V3-Base">🤗 HuggingFace</a></td></tr><tr><td style="text-align:center">DeepSeek-V3</td><td style="text-align:center">671B</td><td style="text-align:center">37B</td><td style="text-align:center">128K</td><td style="text-align:center"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V3">🤗 HuggingFace</a></td></tr></tbody></table></div>
+</div>
+<p><strong>NOTE: The total size of DeepSeek-V3 models on HuggingFace is 685B, which includes 671B of the Main Model weights and 14B of the Multi-Token Prediction (MTP) Module weights.</strong></p>
+<p>To ensure optimal performance and flexibility, we have partnered with open-source communities and hardware vendors to provide multiple ways to run the model locally. For step-by-step guidance, check out Section 6: <a href="https://deepinfra.com/deepseek-ai/DeepSeek-V3#6-how-to-run-locally">How_to Run_Locally</a>.</p>
+<p>For developers looking to dive deeper, we recommend exploring <a href="https://deepinfra.com/deepseek-ai/README_WEIGHTS.md">README_WEIGHTS.md</a> for details on the Main Model weights and the Multi-Token Prediction (MTP) Modules. Please note that MTP support is currently under active development within the community, and we welcome your contributions and feedback.</p>
+<h2 id="user-content-4-evaluation-results">4. Evaluation Results</h2>
+<h3 id="user-content-base-model">Base Model</h3>
+<h4 id="user-content-standard-benchmarks">Standard Benchmarks</h4>
+<div align="center">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-scroll" tabindex="0" role="region" aria-label="Table"><table><thead><tr><th></th><th>Benchmark (Metric)</th><th># Shots</th><th>DeepSeek-V2</th><th>Qwen2.5 72B</th><th>LLaMA3.1 405B</th><th>DeepSeek-V3</th></tr></thead><tbody><tr><td></td><td>Architecture</td><td>-</td><td>MoE</td><td>Dense</td><td>Dense</td><td>MoE</td></tr><tr><td></td><td># Activated Params</td><td>-</td><td>21B</td><td>72B</td><td>405B</td><td>37B</td></tr><tr><td></td><td># Total Params</td><td>-</td><td>236B</td><td>72B</td><td>405B</td><td>671B</td></tr><tr><td>English</td><td>Pile-test (BPB)</td><td>-</td><td>0.606</td><td>0.638</td><td><strong>0.542</strong></td><td>0.548</td></tr><tr><td></td><td>BBH (EM)</td><td>3-shot</td><td>78.8</td><td>79.8</td><td>82.9</td><td><strong>87.5</strong></td></tr><tr><td></td><td>MMLU (Acc.)</td><td>5-shot</td><td>78.4</td><td>85.0</td><td>84.4</td><td><strong>87.1</strong></td></tr><tr><td></td><td>MMLU-Redux (Acc.)</td><td>5-shot</td><td>75.6</td><td>83.2</td><td>81.3</td><td><strong>86.2</strong></td></tr><tr><td></td><td>MMLU-Pro (Acc.)</td><td>5-shot</td><td>51.4</td><td>58.3</td><td>52.8</td><td><strong>64.4</strong></td></tr><tr><td></td><td>DROP (F1)</td><td>3-shot</td><td>80.4</td><td>80.6</td><td>86.0</td><td><strong>89.0</strong></td></tr><tr><td></td><td>ARC-Easy (Acc.)</td><td>25-shot</td><td>97.6</td><td>98.4</td><td>98.4</td><td><strong>98.9</strong></td></tr><tr><td></td><td>ARC-Challenge (Acc.)</td><td>25-shot</td><td>92.2</td><td>94.5</td><td><strong>95.3</strong></td><td><strong>95.3</strong></td></tr><tr><td></td><td>HellaSwag (Acc.)</td><td>10-shot</td><td>87.1</td><td>84.8</td><td><strong>89.2</strong></td><td>88.9</td></tr><tr><td></td><td>PIQA (Acc.)</td><td>0-shot</td><td>83.9</td><td>82.6</td><td><strong>85.9</strong></td><td>84.7</td></tr><tr><td></td><td>WinoGrande (Acc.)</td><td>5-shot</td><td><strong>86.3</strong></td><td>82.3</td><td>85.2</td><td>84.9</td></tr><tr><td></td><td>RACE-Middle (Acc.)</td><td>5-shot</td><td>73.1</td><td>68.1</td><td><strong>74.2</strong></td><td>67.1</td></tr><tr><td></td><td>RACE-High (Acc.)</td><td>5-shot</td><td>52.6</td><td>50.3</td><td><strong>56.8</strong></td><td>51.3</td></tr><tr><td></td><td>TriviaQA (EM)</td><td>5-shot</td><td>80.0</td><td>71.9</td><td><strong>82.7</strong></td><td><strong>82.9</strong></td></tr><tr><td></td><td>NaturalQuestions (EM)</td><td>5-shot</td><td>38.6</td><td>33.2</td><td><strong>41.5</strong></td><td>40.0</td></tr><tr><td></td><td>AGIEval (Acc.)</td><td>0-shot</td><td>57.5</td><td>75.8</td><td>60.6</td><td><strong>79.6</strong></td></tr><tr><td>Code</td><td>HumanEval (Pass@1)</td><td>0-shot</td><td>43.3</td><td>53.0</td><td>54.9</td><td><strong>65.2</strong></td></tr><tr><td></td><td>MBPP (Pass@1)</td><td>3-shot</td><td>65.0</td><td>72.6</td><td>68.4</td><td><strong>75.4</strong></td></tr><tr><td></td><td>LiveCodeBench-Base (Pass@1)</td><td>3-shot</td><td>11.6</td><td>12.9</td><td>15.5</td><td><strong>19.4</strong></td></tr><tr><td></td><td>CRUXEval-I (Acc.)</td><td>2-shot</td><td>52.5</td><td>59.1</td><td>58.5</td><td><strong>67.3</strong></td></tr><tr><td></td><td>CRUXEval-O (Acc.)</td><td>2-shot</td><td>49.8</td><td>59.9</td><td>59.9</td><td><strong>69.8</strong></td></tr><tr><td>Math</td><td>GSM8K (EM)</td><td>8-shot</td><td>81.6</td><td>88.3</td><td>83.5</td><td><strong>89.3</strong></td></tr><tr><td></td><td>MATH (EM)</td><td>4-shot</td><td>43.4</td><td>54.4</td><td>49.0</td><td><strong>61.6</strong></td></tr><tr><td></td><td>MGSM (EM)</td><td>8-shot</td><td>63.6</td><td>76.2</td><td>69.9</td><td><strong>79.8</strong></td></tr><tr><td></td><td>CMath (EM)</td><td>3-shot</td><td>78.7</td><td>84.5</td><td>77.3</td><td><strong>90.7</strong></td></tr><tr><td>Chinese</td><td>CLUEWSC (EM)</td><td>5-shot</td><td>82.0</td><td>82.5</td><td><strong>83.0</strong></td><td>82.7</td></tr><tr><td></td><td>C-Eval (Acc.)</td><td>5-shot</td><td>81.4</td><td>89.2</td><td>72.5</td><td><strong>90.1</strong></td></tr><tr><td></td><td>CMMLU (Acc.)</td><td>5-shot</td><td>84.0</td><td><strong>89.5</strong></td><td>73.7</td><td>88.8</td></tr><tr><td></td><td>CMRC (EM)</td><td>1-shot</td><td><strong>77.4</strong></td><td>75.8</td><td>76.0</td><td>76.3</td></tr><tr><td></td><td>C3 (Acc.)</td><td>0-shot</td><td>77.4</td><td>76.7</td><td><strong>79.7</strong></td><td>78.6</td></tr><tr><td></td><td>CCPM (Acc.)</td><td>0-shot</td><td><strong>93.0</strong></td><td>88.5</td><td>78.6</td><td>92.0</td></tr><tr><td>Multilingual</td><td>MMMLU-non-English (Acc.)</td><td>5-shot</td><td>64.0</td><td>74.8</td><td>73.8</td><td><strong>79.4</strong></td></tr></tbody></table></div>
+</div>
+<p>Note: Best results are shown in bold. Scores with a gap not exceeding 0.3 are considered to be at the same level. DeepSeek-V3 achieves the best performance on most benchmarks, especially on math and code tasks.
+For more evaluation details, please check our paper.</p>
+<h4 id="user-content-context-window">Context Window</h4>
+<p align="center">
+  <img width="80%" src="https://deepinfra.com/deepseek-ai/figures/niah.png">
+</p>
+<p>Evaluation results on the <code>Needle In A Haystack</code> (NIAH) tests.  DeepSeek-V3 performs well across all context window lengths up to <strong>128K</strong>.</p>
+<h3 id="user-content-chat-model">Chat Model</h3>
+<h4 id="user-content-standard-benchmarks-models-larger-than-67b">Standard Benchmarks (Models larger than 67B)</h4>
+<div align="center">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-scroll" tabindex="0" role="region" aria-label="Table"><table><thead><tr><th></th><th><strong>Benchmark (Metric)</strong></th><th><strong>DeepSeek V2-0506</strong></th><th><strong>DeepSeek V2.5-0905</strong></th><th><strong>Qwen2.5 72B-Inst.</strong></th><th><strong>Llama3.1 405B-Inst.</strong></th><th><strong>Claude-3.5-Sonnet-1022</strong></th><th><strong>GPT-4o 0513</strong></th><th><strong>DeepSeek V3</strong></th></tr></thead><tbody><tr><td></td><td>Architecture</td><td>MoE</td><td>MoE</td><td>Dense</td><td>Dense</td><td>-</td><td>-</td><td>MoE</td></tr><tr><td></td><td># Activated Params</td><td>21B</td><td>21B</td><td>72B</td><td>405B</td><td>-</td><td>-</td><td>37B</td></tr><tr><td></td><td># Total Params</td><td>236B</td><td>236B</td><td>72B</td><td>405B</td><td>-</td><td>-</td><td>671B</td></tr><tr><td>English</td><td>MMLU (EM)</td><td>78.2</td><td>80.6</td><td>85.3</td><td><strong>88.6</strong></td><td><strong>88.3</strong></td><td>87.2</td><td><strong>88.5</strong></td></tr><tr><td></td><td>MMLU-Redux (EM)</td><td>77.9</td><td>80.3</td><td>85.6</td><td>86.2</td><td><strong>88.9</strong></td><td>88.0</td><td><strong>89.1</strong></td></tr><tr><td></td><td>MMLU-Pro (EM)</td><td>58.5</td><td>66.2</td><td>71.6</td><td>73.3</td><td><strong>78.0</strong></td><td>72.6</td><td>75.9</td></tr><tr><td></td><td>DROP (3-shot F1)</td><td>83.0</td><td>87.8</td><td>76.7</td><td>88.7</td><td>88.3</td><td>83.7</td><td><strong>91.6</strong></td></tr><tr><td></td><td>IF-Eval (Prompt Strict)</td><td>57.7</td><td>80.6</td><td>84.1</td><td>86.0</td><td><strong>86.5</strong></td><td>84.3</td><td>86.1</td></tr><tr><td></td><td>GPQA-Diamond (Pass@1)</td><td>35.3</td><td>41.3</td><td>49.0</td><td>51.1</td><td><strong>65.0</strong></td><td>49.9</td><td>59.1</td></tr><tr><td></td><td>SimpleQA (Correct)</td><td>9.0</td><td>10.2</td><td>9.1</td><td>17.1</td><td>28.4</td><td><strong>38.2</strong></td><td>24.9</td></tr><tr><td></td><td>FRAMES (Acc.)</td><td>66.9</td><td>65.4</td><td>69.8</td><td>70.0</td><td>72.5</td><td><strong>80.5</strong></td><td>73.3</td></tr><tr><td></td><td>LongBench v2 (Acc.)</td><td>31.6</td><td>35.4</td><td>39.4</td><td>36.1</td><td>41.0</td><td>48.1</td><td><strong>48.7</strong></td></tr><tr><td>Code</td><td>HumanEval-Mul (Pass@1)</td><td>69.3</td><td>77.4</td><td>77.3</td><td>77.2</td><td>81.7</td><td>80.5</td><td><strong>82.6</strong></td></tr><tr><td></td><td>LiveCodeBench (Pass@1-COT)</td><td>18.8</td><td>29.2</td><td>31.1</td><td>28.4</td><td>36.3</td><td>33.4</td><td><strong>40.5</strong></td></tr><tr><td></td><td>LiveCodeBench (Pass@1)</td><td>20.3</td><td>28.4</td><td>28.7</td><td>30.1</td><td>32.8</td><td>34.2</td><td><strong>37.6</strong></td></tr><tr><td></td><td>Codeforces (Percentile)</td><td>17.5</td><td>35.6</td><td>24.8</td><td>25.3</td><td>20.3</td><td>23.6</td><td><strong>51.6</strong></td></tr><tr><td></td><td>SWE Verified (Resolved)</td><td>-</td><td>22.6</td><td>23.8</td><td>24.5</td><td><strong>50.8</strong></td><td>38.8</td><td>42.0</td></tr><tr><td></td><td>Aider-Edit (Acc.)</td><td>60.3</td><td>71.6</td><td>65.4</td><td>63.9</td><td><strong>84.2</strong></td><td>72.9</td><td>79.7</td></tr><tr><td></td><td>Aider-Polyglot (Acc.)</td><td>-</td><td>18.2</td><td>7.6</td><td>5.8</td><td>45.3</td><td>16.0</td><td><strong>49.6</strong></td></tr><tr><td>Math</td><td>AIME 2024 (Pass@1)</td><td>4.6</td><td>16.7</td><td>23.3</td><td>23.3</td><td>16.0</td><td>9.3</td><td><strong>39.2</strong></td></tr><tr><td></td><td>MATH-500 (EM)</td><td>56.3</td><td>74.7</td><td>80.0</td><td>73.8</td><td>78.3</td><td>74.6</td><td><strong>90.2</strong></td></tr><tr><td></td><td>CNMO 2024 (Pass@1)</td><td>2.8</td><td>10.8</td><td>15.9</td><td>6.8</td><td>13.1</td><td>10.8</td><td><strong>43.2</strong></td></tr><tr><td>Chinese</td><td>CLUEWSC (EM)</td><td>89.9</td><td>90.4</td><td><strong>91.4</strong></td><td>84.7</td><td>85.4</td><td>87.9</td><td>90.9</td></tr><tr><td></td><td>C-Eval (EM)</td><td>78.6</td><td>79.5</td><td>86.1</td><td>61.5</td><td>76.7</td><td>76.0</td><td><strong>86.5</strong></td></tr><tr><td></td><td>C-SimpleQA (Correct)</td><td>48.5</td><td>54.1</td><td>48.4</td><td>50.4</td><td>51.3</td><td>59.3</td><td><strong>64.8</strong></td></tr></tbody></table></div>
+<p>Note: All models are evaluated in a configuration that limits the output length to 8K. Benchmarks containing fewer than 1000 samples are tested multiple times using varying temperature settings to derive robust final results. DeepSeek-V3 stands as the best-performing open-source model, and also exhibits competitive performance against frontier closed-source models.</p>
+</div>
+<h4 id="user-content-open-ended-generation-evaluation">Open Ended Generation Evaluation</h4>
+<div align="center">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-scroll" tabindex="0" role="region" aria-label="Table"><table><thead><tr><th>Model</th><th>Arena-Hard</th><th>AlpacaEval 2.0</th></tr></thead><tbody><tr><td>DeepSeek-V2.5-0905</td><td>76.2</td><td>50.5</td></tr><tr><td>Qwen2.5-72B-Instruct</td><td>81.2</td><td>49.1</td></tr><tr><td>LLaMA-3.1 405B</td><td>69.3</td><td>40.5</td></tr><tr><td>GPT-4o-0513</td><td>80.4</td><td>51.1</td></tr><tr><td>Claude-Sonnet-3.5-1022</td><td>85.2</td><td>52.0</td></tr><tr><td>DeepSeek-V3</td><td><strong>85.5</strong></td><td><strong>70.0</strong></td></tr></tbody></table></div>
+<p>Note: English open-ended conversation evaluations. For AlpacaEval 2.0, we use the length-controlled win rate as the metric.</p>
+</div>
+<h2 id="user-content-5-chat-website--api-platform">5. Chat Website &amp; API Platform</h2>
+<p>You can chat with DeepSeek-V3 on DeepSeek's official website: <a href="https://chat.deepseek.com/sign_in">chat.deepseek.com</a></p>
+<p>We also provide OpenAI-Compatible API at DeepSeek Platform: <a href="https://platform.deepseek.com/">platform.deepseek.com</a></p>
+<h2 id="user-content-6-how-to-run-locally">6. How to Run Locally</h2>
+<p>DeepSeek-V3 can be deployed locally using the following hardware and open-source community software:</p>
+<ol>
+<li><strong>DeepSeek-Infer Demo</strong>: We provide a simple and lightweight demo for FP8 and BF16 inference.</li>
+<li><strong>SGLang</strong>: Fully support the DeepSeek-V3 model in both BF16 and FP8 inference modes.</li>
+<li><strong>LMDeploy</strong>: Enables efficient FP8 and BF16 inference for local and cloud deployment.</li>
+<li><strong>TensorRT-LLM</strong>: Currently supports BF16 inference and INT4/8 quantization, with FP8 support coming soon.</li>
+<li><strong>vLLM</strong>: Support DeekSeek-V3 model with FP8 and BF16 modes for tensor parallelism and pipeline parallelism.</li>
+<li><strong>AMD GPU</strong>: Enables running the DeepSeek-V3 model on AMD GPUs via SGLang in both BF16 and FP8 modes.</li>
+<li><strong>Huawei Ascend NPU</strong>: Supports running DeepSeek-V3 on Huawei Ascend devices.</li>
+</ol>
+<p>Since FP8 training is natively adopted in our framework, we only provide FP8 weights. If you require BF16 weights for experimentation, you can use the provided conversion script to perform the transformation.</p>
+<p>Here is an example of converting FP8 weights to BF16:</p>
+<pre><code class="hljs language-shell">cd inference
+python fp8_cast_bf16.py --input-fp8-hf-path /path/to/fp8_weights --output-bf16-hf-path /path/to/bf16_weights
+</code></pre>
+<p><strong>NOTE: Huggingface's Transformers has not been directly supported yet.</strong></p>
+<h3 id="user-content-61-inference-with-deepseek-infer-demo-example-only">6.1 Inference with DeepSeek-Infer Demo (example only)</h3>
+<h4 id="user-content-model-weights--demo-code-preparation">Model Weights &amp; Demo Code Preparation</h4>
+<p>First, clone our DeepSeek-V3 GitHub repository:</p>
+<pre><code class="hljs language-shell">git clone https://github.com/deepseek-ai/DeepSeek-V3.git
+</code></pre>
+<p>Navigate to the <code>inference</code> folder and install dependencies listed in <code>requirements.txt</code>.</p>
+<pre><code class="hljs language-shell">cd DeepSeek-V3/inference
+pip install -r requirements.txt
+</code></pre>
+<p>Download the model weights from HuggingFace, and put them into <code>/path/to/DeepSeek-V3</code> folder.</p>
+<h4 id="user-content-model-weights-conversion">Model Weights Conversion</h4>
+<p>Convert HuggingFace model weights to a specific format:</p>
+<pre><code class="hljs language-shell">python convert.py --hf-ckpt-path /path/to/DeepSeek-V3 --save-path /path/to/DeepSeek-V3-Demo --n-experts 256 --model-parallel 16
+</code></pre>
+<h4 id="user-content-run">Run</h4>
+<p>Then you can chat with DeepSeek-V3:</p>
+<pre><code class="hljs language-shell">torchrun --nnodes 2 --nproc-per-node 8 generate.py --node-rank $RANK --master-addr $ADDR --ckpt-path /path/to/DeepSeek-V3-Demo --config configs/config_671B.json --interactive --temperature 0.7 --max-new-tokens 200
+</code></pre>
+<p>Or batch inference on a given file:</p>
+<pre><code class="hljs language-shell">torchrun --nnodes 2 --nproc-per-node 8 generate.py --node-rank $RANK --master-addr $ADDR --ckpt-path /path/to/DeepSeek-V3-Demo --config configs/config_671B.json --input-file $FILE
+</code></pre>
+<h3 id="user-content-62-inference-with-sglang-recommended">6.2 Inference with SGLang (recommended)</h3>
+<p><a href="https://github.com/sgl-project/sglang">SGLang</a> currently supports MLA optimizations, FP8 (W8A8), FP8 KV Cache, and Torch Compile, delivering state-of-the-art latency and throughput performance among open-source frameworks.</p>
+<p>Notably, <a href="https://github.com/sgl-project/sglang/releases/tag/v0.4.1">SGLang v0.4.1</a> fully supports running DeepSeek-V3 on both <strong>NVIDIA and AMD GPUs</strong>, making it a highly versatile and robust solution.</p>
+<p>Here are the launch instructions from the SGLang team: <a href="https://github.com/sgl-project/sglang/tree/main/benchmark/deepseek_v3">https://github.com/sgl-project/sglang/tree/main/benchmark/deepseek_v3</a></p>
+<h3 id="user-content-63-inference-with-lmdeploy-recommended">6.3 Inference with LMDeploy (recommended)</h3>
+<p><a href="https://github.com/InternLM/lmdeploy">LMDeploy</a>, a flexible and high-performance inference and serving framework tailored for large language models, now supports DeepSeek-V3. It offers both offline pipeline processing and online deployment capabilities, seamlessly integrating with PyTorch-based workflows.</p>
+<p>For comprehensive step-by-step instructions on running DeepSeek-V3 with LMDeploy, please refer to here: <a href="https://github.com/InternLM/lmdeploy/issues/2960">https://github.com/InternLM/lmdeploy/issues/2960</a></p>
+<h3 id="user-content-64-inference-with-trt-llm-recommended">6.4 Inference with TRT-LLM (recommended)</h3>
+<p><a href="https://github.com/NVIDIA/TensorRT-LLM">TensorRT-LLM</a> now supports the DeepSeek-V3 model, offering precision options such as BF16 and INT4/INT8 weight-only. Support for FP8 is currently in progress and will be released soon. You can access the custom branch of TRTLLM specifically for DeepSeek-V3 support through the following link to experience the new features directly: <a href="https://github.com/NVIDIA/TensorRT-LLM/tree/deepseek/examples/deepseek_v3">https://github.com/NVIDIA/TensorRT-LLM/tree/deepseek/examples/deepseek_v3</a>.</p>
+<h3 id="user-content-65-inference-with-vllm-recommended">6.5 Inference with vLLM (recommended)</h3>
+<p><a href="https://github.com/vllm-project/vllm">vLLM</a> v0.6.6 supports DeepSeek-V3 inference for FP8 and BF16 modes on both NVIDIA and AMD GPUs. Aside from standard techniques, vLLM offers <em>pipeline parallelism</em> allowing you to run this model on multiple machines connected by networks. For detailed guidance, please refer to the <a href="https://docs.vllm.ai/en/latest/serving/distributed_serving.html">vLLM instructions</a>. Please feel free to follow <a href="https://github.com/vllm-project/vllm/issues/11539">the enhancement plan</a> as well.</p>
+<h3 id="user-content-66-recommended-inference-functionality-with-amd-gpus">6.6 Recommended Inference Functionality with AMD GPUs</h3>
+<p>In collaboration with the AMD team, we have achieved Day-One support for AMD GPUs using SGLang, with full compatibility for both FP8 and BF16 precision. For detailed guidance, please refer to the <a href="https://deepinfra.com/deepseek-ai/DeepSeek-V3#63-inference-with-lmdeploy-recommended">SGLang instructions</a>.</p>
+<h3 id="user-content-67-recommended-inference-functionality-with-huawei-ascend-npus">6.7 Recommended Inference Functionality with Huawei Ascend NPUs</h3>
+<p>The <a href="https://www.hiascend.com/en/software/mindie">MindIE</a> framework from the Huawei Ascend community has successfully adapted the BF16 version of DeepSeek-V3. For step-by-step guidance on Ascend NPUs, please follow the <a href="https://modelers.cn/models/MindIE/deepseekv3">instructions here</a>.</p>
+<h2 id="user-content-7-license">7. License</h2>
+<p>This code repository is licensed under <a href="https://deepinfra.com/deepseek-ai/LICENSE-CODE">the MIT License</a>. The use of DeepSeek-V3 Base/Chat models is subject to <a href="https://deepinfra.com/deepseek-ai/LICENSE-MODEL">the Model License</a>. DeepSeek-V3 series (including Base and Chat) supports commercial use.</p>
+<h2 id="user-content-8-citation">8. Citation</h2>
+<pre><code>@misc{deepseekai2024deepseekv3technicalreport,
+      title={DeepSeek-V3 Technical Report}, 
+      author={DeepSeek-AI and Aixin Liu and Bei Feng and Bing Xue and Bingxuan Wang and Bochao Wu and Chengda Lu and Chenggang Zhao and Chengqi Deng and Chenyu Zhang and Chong Ruan and Damai Dai and Daya Guo and Dejian Yang and Deli Chen and Dongjie Ji and Erhang Li and Fangyun Lin and Fucong Dai and Fuli Luo and Guangbo Hao and Guanting Chen and Guowei Li and H. Zhang and Han Bao and Hanwei Xu and Haocheng Wang and Haowei Zhang and Honghui Ding and Huajian Xin and Huazuo Gao and Hui Li and Hui Qu and J. L. Cai and Jian Liang and Jianzhong Guo and Jiaqi Ni and Jiashi Li and Jiawei Wang and Jin Chen and Jingchang Chen and Jingyang Yuan and Junjie Qiu and Junlong Li and Junxiao Song and Kai Dong and Kai Hu and Kaige Gao and Kang Guan and Kexin Huang and Kuai Yu and Lean Wang and Lecong Zhang and Lei Xu and Leyi Xia and Liang Zhao and Litong Wang and Liyue Zhang and Meng Li and Miaojun Wang and Mingchuan Zhang and Minghua Zhang and Minghui Tang and Mingming Li and Ning Tian and Panpan Huang and Peiyi Wang and Peng Zhang and Qiancheng Wang and Qihao Zhu and Qinyu Chen and Qiushi Du and R. J. Chen and R. L. Jin and Ruiqi Ge and Ruisong Zhang and Ruizhe Pan and Runji Wang and Runxin Xu and Ruoyu Zhang and Ruyi Chen and S. S. Li and Shanghao Lu and Shangyan Zhou and Shanhuang Chen and Shaoqing Wu and Shengfeng Ye and Shengfeng Ye and Shirong Ma and Shiyu Wang and Shuang Zhou and Shuiping Yu and Shunfeng Zhou and Shuting Pan and T. Wang and Tao Yun and Tian Pei and Tianyu Sun and W. L. Xiao and Wangding Zeng and Wanjia Zhao and Wei An and Wen Liu and Wenfeng Liang and Wenjun Gao and Wenqin Yu and Wentao Zhang and X. Q. Li and Xiangyue Jin and Xianzu Wang and Xiao Bi and Xiaodong Liu and Xiaohan Wang and Xiaojin Shen and Xiaokang Chen and Xiaokang Zhang and Xiaosha Chen and Xiaotao Nie and Xiaowen Sun and Xiaoxiang Wang and Xin Cheng and Xin Liu and Xin Xie and Xingchao Liu and Xingkai Yu and Xinnan Song and Xinxia Shan and Xinyi Zhou and Xinyu Yang and Xinyuan Li and Xuecheng Su and Xuheng Lin and Y. K. Li and Y. Q. Wang and Y. X. Wei and Y. X. Zhu and Yang Zhang and Yanhong Xu and Yanhong Xu and Yanping Huang and Yao Li and Yao Zhao and Yaofeng Sun and Yaohui Li and Yaohui Wang and Yi Yu and Yi Zheng and Yichao Zhang and Yifan Shi and Yiliang Xiong and Ying He and Ying Tang and Yishi Piao and Yisong Wang and Yixuan Tan and Yiyang Ma and Yiyuan Liu and Yongqiang Guo and Yu Wu and Yuan Ou and Yuchen Zhu and Yuduan Wang and Yue Gong and Yuheng Zou and Yujia He and Yukun Zha and Yunfan Xiong and Yunxian Ma and Yuting Yan and Yuxiang Luo and Yuxiang You and Yuxuan Liu and Yuyang Zhou and Z. F. Wu and Z. Z. Ren and Zehui Ren and Zhangli Sha and Zhe Fu and Zhean Xu and Zhen Huang and Zhen Zhang and Zhenda Xie and Zhengyan Zhang and Zhewen Hao and Zhibin Gou and Zhicheng Ma and Zhigang Yan and Zhihong Shao and Zhipeng Xu and Zhiyu Wu and Zhongyu Zhang and Zhuoshu Li and Zihui Gu and Zijia Zhu and Zijun Liu and Zilin Li and Ziwei Xie and Ziyang Song and Ziyi Gao and Zizheng Pan},
+      year={2024},
+      eprint={2412.19437},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2412.19437}, 
+}
+</code></pre>
+<h2 id="user-content-9-contact">9. Contact</h2>
+<p>If you have any questions, please raise an issue or contact us at <a href="https://deepinfra.com/deepseek-ai/service@deepseek.com">service@deepseek.com</a>.</p></div></div></div></div></div></div></div></div><div aria-labelledby=":R55a9m:-T-1" id=":R55a9m:-P-1" role="tabpanel" class="MuiTabPanel-root MuiTabPanel-hidden"></div></div></div><div class="MuiBox-root mui-style-i9gxme"></div><div class="MuiBox-root mui-style-8kr2w1"><div class="MuiContainer-root MuiContainer-maxWidthLg mui-style-13g0qq4"><div class="MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-5 mui-style-1cp52j0"><div class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12 MuiGrid-grid-md-12 MuiGrid-grid-lg-3 mui-style-ja4s3e"><img alt="Footer Logo" loading="lazy" width="173" height="49" decoding="async" data-nimg="1" style="color:transparent" src="https://deepinfra.com/_next/static/media/footer_logo.b3e9d8d3.svg"><div class="mui-style-cj5pj0"><img src="https://static.sprinto.com/_next/static/images/framework/soc2.png" alt="SOC 2 Certified" style="height:72px" aria-label="SOC 2 Certified" class=""><img src="https://static.sprinto.com/_next/static/images/framework/iso-27001.png" alt="ISO 27001 Certified" style="height:72px" aria-label="ISO 27001 Certified" class=""></div><div class="mui-style-p9z29f"><p class="MuiTypography-root MuiTypography-manrope mui-style-137wmo3">Have questions or need a custom solution?</p><a class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-disableElevation MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-disableElevation mui-style-18ysrdp" tabindex="0" href="https://deepinfra.com/contact-sales">Contact sales</a></div></div><div class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12 MuiGrid-grid-md-4 MuiGrid-grid-lg-3 mui-style-zavb8r"><div class="MuiBox-root mui-style-0"><p class="MuiTypography-root MuiTypography-manrope mui-style-1y778d6">Company</p><div class="MuiGrid-root MuiGrid-container mui-style-1dktyat"><div class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-6 mui-style-1s50f5r"><a class="MuiTypography-root MuiTypography-manrope MuiLink-root MuiLink-underlineNone mui-style-xtbqe9" target="_self" href="https://deepinfra.com/pricing">Pricing</a></div><div class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-6 mui-style-1s50f5r"><a class="MuiTypography-root MuiTypography-manrope MuiLink-root MuiLink-underlineNone mui-style-xtbqe9" href="https://docs.deepinfra.com/" target="_blank" rel="noopener noreferrer">Docs</a></div><div class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-6 mui-style-1s50f5r"><a class="MuiTypography-root MuiTypography-manrope MuiLink-root MuiLink-underlineNone mui-style-xtbqe9" target="_self" href="https://deepinfra.com/compare">Compare</a></div><div class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-6 mui-style-1s50f5r"><a class="MuiTypography-root MuiTypography-manrope MuiLink-root MuiLink-underlineNone mui-style-xtbqe9" target="_self" href="https://deepinfra.com/deepstart">DeepStart</a></div><div class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-6 mui-style-1s50f5r"><a class="MuiTypography-root MuiTypography-manrope MuiLink-root MuiLink-underlineNone mui-style-xtbqe9" target="_self" href="https://deepinfra.com/sandboxes">Sandboxes</a></div><div class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-6 mui-style-1s50f5r"><a class="MuiTypography-root MuiTypography-manrope MuiLink-root MuiLink-underlineNone mui-style-xtbqe9" target="_self" href="https://deepinfra.com/hosted-agents">Hosted agents</a></div><div class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-6 mui-style-1s50f5r"><a class="MuiTypography-root MuiTypography-manrope MuiLink-root MuiLink-underlineNone mui-style-xtbqe9" target="_self" href="https://deepinfra.com/about">About</a></div><div class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-6 mui-style-1s50f5r"><a class="MuiTypography-root MuiTypography-manrope MuiLink-root MuiLink-underlineNone mui-style-xtbqe9" target="_self" href="https://deepinfra.com/careers">Careers</a></div><div class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-6 mui-style-1s50f5r"><a class="MuiTypography-root MuiTypography-manrope MuiLink-root MuiLink-underlineNone mui-style-xtbqe9" target="_self" href="https://deepinfra.com/contact-sales">Contact us</a></div><div class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-6 mui-style-1s50f5r"><a class="MuiTypography-root MuiTypography-manrope MuiLink-root MuiLink-underlineNone mui-style-xtbqe9" target="_self" href="https://deepinfra.com/media-center">Media Center</a></div><div class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-6 mui-style-1s50f5r"><a class="MuiTypography-root MuiTypography-manrope MuiLink-root MuiLink-underlineNone mui-style-xtbqe9" href="https://trust.deepinfra.com/" target="_blank" rel="noopener noreferrer">Trust Center</a></div><div class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-6 mui-style-1s50f5r"><a class="MuiTypography-root MuiTypography-manrope MuiLink-root MuiLink-underlineNone mui-style-xtbqe9" href="https://status.deepinfra.com/" target="_blank" rel="noopener noreferrer">Status</a></div><div class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-6 mui-style-1s50f5r"><a class="MuiTypography-root MuiTypography-manrope MuiLink-root MuiLink-underlineNone mui-style-xtbqe9" href="https://deepgpt.com/" target="_blank" rel="noopener noreferrer">DeepGPT</a></div></div></div></div><div class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12 MuiGrid-grid-md-4 MuiGrid-grid-lg-3 mui-style-6fiaes"><div class="MuiBox-root mui-style-0"><p class="MuiTypography-root MuiTypography-manrope mui-style-1y778d6">Latest Models</p><div class="mui-style-ikzlcq"><a class="MuiTypography-root MuiTypography-manrope MuiLink-root MuiLink-underlineNone mui-style-1xg5gwt" title="Wan-AI/HappyWan" href="https://deepinfra.com/Wan-AI/HappyWan"><span class="MuiBox-root mui-style-zjv28">Wan-AI<!-- -->/</span><span class="MuiBox-root mui-style-1o4wo1x">HappyWan</span></a><a class="MuiTypography-root MuiTypography-manrope MuiLink-root MuiLink-underlineNone mui-style-1xg5gwt" title="nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4" href="https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4"><span class="MuiBox-root mui-style-zjv28">nvidia<!-- -->/</span><span class="MuiBox-root mui-style-1o4wo1x">NVIDIA-Nemotron-3.5-Decision-8B-NVFP4</span></a><a class="MuiTypography-root MuiTypography-manrope MuiLink-root MuiLink-underlineNone mui-style-1xg5gwt" title="deepseek-ai/DeepSeek-V4.1-Flash-1214" href="https://deepinfra.com/deepseek-ai/DeepSeek-V4.1-Flash-1214"><span class="MuiBox-root mui-style-zjv28">deepseek-ai<!-- -->/</span><span class="MuiBox-root mui-style-1o4wo1x">DeepSeek-V4.1-Flash-1214</span></a><a class="MuiTypography-root MuiTypography-manrope MuiLink-root MuiLink-underlineNone mui-style-1xg5gwt" title="Lightricks/LTX-Layout-to-Render" href="https://deepinfra.com/Lightricks/LTX-Layout-to-Render"><span class="MuiBox-root mui-style-zjv28">Lightricks<!-- -->/</span><span class="MuiBox-root mui-style-1o4wo1x">LTX-Layout-to-Render</span></a><a class="MuiTypography-root MuiTypography-manrope MuiLink-root MuiLink-underlineNone mui-style-1xg5gwt" title="nace-ai/drex-max-v2" href="https://deepinfra.com/nace-ai/drex-max-v2"><span class="MuiBox-root mui-style-zjv28">nace-ai<!-- -->/</span><span class="MuiBox-root mui-style-1o4wo1x">drex-max-v2</span></a></div></div></div><div class="MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12 MuiGrid-grid-md-4 MuiGrid-grid-lg-3 mui-style-6fiaes"><div class="MuiBox-root mui-style-0"><p class="MuiTypography-root MuiTypography-manrope mui-style-1y778d6">Featured Models</p><div class="mui-style-ikzlcq"><a class="MuiTypography-root MuiTypography-manrope MuiLink-root MuiLink-underlineNone mui-style-1xg5gwt" title="nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B" href="https://deepinfra.com/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B"><span class="MuiBox-root mui-style-zjv28">nvidia/</span><span class="MuiBox-root mui-style-1o4wo1x">NVIDIA-Nemotron-3-Ultra-550B-A55B</span></a><a class="MuiTypography-root MuiTypography-manrope MuiLink-root MuiLink-underlineNone mui-style-1xg5gwt" title="tencent/Hy4-flash" href="https://deepinfra.com/tencent/Hy4-flash"><span class="MuiBox-root mui-style-zjv28">tencent/</span><span class="MuiBox-root mui-style-1o4wo1x">Hy4-flash</span></a><a class="MuiTypography-root MuiTypography-manrope MuiLink-root MuiLink-underlineNone mui-style-1xg5gwt" title="deepseek-ai/DeepSeek-V4.1-Flash" href="https://deepinfra.com/deepseek-ai/DeepSeek-V4.1-Flash"><span class="MuiBox-root mui-style-zjv28">deepseek-ai/</span><span class="MuiBox-root mui-style-1o4wo1x">DeepSeek-V4.1-Flash</span></a><a class="MuiTypography-root MuiTypography-manrope MuiLink-root MuiLink-underlineNone mui-style-1xg5gwt" title="zai-org/GLM-5.3" href="https://deepinfra.com/zai-org/GLM-5.3"><span class="MuiBox-root mui-style-zjv28">zai-org/</span><span class="MuiBox-root mui-style-1o4wo1x">GLM-5.3</span></a><a class="MuiTypography-root MuiTypography-manrope MuiLink-root MuiLink-underlineNone mui-style-1xg5gwt" title="deepseek-ai/DeepSeek-V4.1-Flash-1017" href="https://deepinfra.com/deepseek-ai/DeepSeek-V4.1-Flash-1017"><span class="MuiBox-root mui-style-zjv28">deepseek-ai/</span><span class="MuiBox-root mui-style-1o4wo1x">DeepSeek-V4.1-Flash-1017</span></a></div></div></div></div><img alt="Built With Love in Palo Alto" loading="lazy" width="1200" height="71" decoding="async" data-nimg="1" style="color:transparent;display:block;width:100%;height:auto;object-fit:cover" src="https://deepinfra.com/_next/static/media/love.ce60156e.svg"><div class="MuiBox-root mui-style-1y4bdat"><div class="mui-style-1cy1ss7"><a class="MuiButtonBase-root MuiIconButton-root MuiIconButton-colorInherit MuiIconButton-sizeMedium mui-style-jx4zjj" tabindex="0" href="https://linkedin.com/company/deep-infra" aria-label="visit deepinfra on linkedin"><span class="MuiTouchRipple-root mui-style-w0pj6f"></span></a><a class="MuiButtonBase-root MuiIconButton-root MuiIconButton-colorInherit MuiIconButton-sizeMedium mui-style-jx4zjj" tabindex="0" href="https://x.com/DeepInfra" aria-label="visit deepinfra on X"><span class="MuiTouchRipple-root mui-style-w0pj6f"></span></a><a class="MuiButtonBase-root MuiIconButton-root MuiIconButton-colorInherit MuiIconButton-sizeMedium mui-style-jx4zjj" tabindex="0" href="https://github.com/DeepInfra" aria-label="visit deepinfra on github"><span class="MuiTouchRipple-root mui-style-w0pj6f"></span></a><a class="MuiButtonBase-root MuiIconButton-root MuiIconButton-colorInherit MuiIconButton-sizeMedium mui-style-jx4zjj" tabindex="0" href="https://discord.gg/x88dCvhqYq" aria-label="visit deepinfra on discord"><span class="MuiTouchRipple-root mui-style-w0pj6f"></span></a></div><div class="mui-style-gy42jz"><p class="MuiTypography-root MuiTypography-manrope mui-style-1fxxkl5">© 2026 DeepInfra. All rights reserved.</p><div class="mui-style-14jb539"><a class="MuiTypography-root MuiTypography-manrope MuiLink-root MuiLink-underlineNone mui-style-xtbqe9" href="https://deepinfra.com/privacy">Privacy Policy</a><a class="MuiTypography-root MuiTypography-manrope MuiLink-root MuiLink-underlineNone mui-style-xtbqe9" href="https://deepinfra.com/terms">Terms of Service</a></div></div></div></div></div></div></div><next-route-announcer><p aria-live="assertive" id="__next-route-announcer__" role="alert" style="border: 0px; clip: rect(0px, 0px, 0px, 0px); height: 1px; margin: -1px; overflow: hidden; padding: 0px; position: absolute; top: 0px; width: 1px; white-space: nowrap; overflow-wrap: normal;"></p></next-route-announcer></body></html>
