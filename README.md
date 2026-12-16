@@ -28,3 +28,36 @@ Copy Your Key Copy the API key (it will be a long string that starts with fc-...
 Add the Key to Your Project Open the .env file in your project folder. Paste your Firecrawl API key directly after FIRECRAWL_API_KEY=. Your .env file should look like this (but with your real keys):
 FIRECRAWL_API_KEY=fc-your-firecrawl-key-goes-here
 That's it! Once your key is in the .env file, your starter_server.py will be able to connect to Firecrawl and scrape the websites.
+
+
+
+```
+
+python - <<'PY'
+import os
+import zipfile
+
+root = os.getcwd()
+output = os.path.join(root, "PriceScout_submission.zip")
+
+with zipfile.ZipFile(output, "w", zipfile.ZIP_DEFLATED) as z:
+    for folder, dirs, files in os.walk(root):
+        dirs[:] = [
+            d for d in dirs
+            if d not in {".venv", "venv", "__pycache__", ".git"}
+        ]
+        for filename in files:
+            path = os.path.join(folder, filename)
+            relative = os.path.relpath(path, root)
+
+            if filename == ".env" or filename.endswith(".pyc"):
+                continue
+            if relative == "PriceScout_submission.zip":
+                continue
+
+            z.write(path, relative)
+
+print(f"Created: {output}")
+print(f"Size: {os.path.getsize(output):,} bytes")
+PY
+```

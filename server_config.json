@@ -1,8 +1,11 @@
 {
-    "mcpServers": {        
+    "mcpServers": {
         "llm_inference": {
             "command": "uv",
-            "args": ["run", "starter_server.py"]
+            "args": [
+                "run",
+                "starter_server.py"
+            ]
         },
         "sqlite": {
             "command": "uvx",
@@ -15,8 +18,9 @@
             ]
         },
         "filesystem": {
-            "command": "npx",
+            "command": "/home/student/.local/node-v22.24.0/node-v22.24.0-linux-x64/bin/node",
             "args": [
+                "/home/student/.local/node-v22.24.0/node-v22.24.0-linux-x64/lib/node_modules/npm/bin/npx-cli.js",
                 "-y",
                 "@modelcontextprotocol/server-filesystem",
                 "."

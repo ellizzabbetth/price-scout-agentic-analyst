@@ -107,10 +107,15 @@ class Server:
         if not command:
             raise ValueError("Server command cannot be None.")
 
+        server_env = {**os.environ, **self.config.get("env", {})}
+        if self.name == "filesystem":
+            node_bin = "/home/student/.local/node-v22.24.0/node-v22.24.0-linux-x64/bin"
+            server_env["PATH"] = node_bin + os.pathsep + server_env.get("PATH", "")
+
         server_params = StdioServerParameters(
             command=command,
             args=self.config.get("args", []),
-            env={**os.environ, **self.config.get("env", {})},
+            env=server_env,
         )
 
         try:
